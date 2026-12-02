@@ -1,0 +1,977 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="8–128 characters, including a letter and number" xml:space="preserve">
+    <value>من ٨ إلى ١٢٨ حرفًا، مع حرف ورقم</value>
+  </data>
+  <data name="A better everyday setup" xml:space="preserve">
+    <value>تجهيز أفضل لكل يوم</value>
+  </data>
+  <data name="A category with this name already exists." xml:space="preserve">
+    <value>توجد فئة بهذا الاسم بالفعل.</value>
+  </data>
+  <data name="A live view of the TechHub store and the work that needs attention." xml:space="preserve">
+    <value>ملخص المتجر والمهام التي تحتاج إلى متابعة.</value>
+  </data>
+  <data name="Accessories" xml:space="preserve">
+    <value>ملحقات</value>
+  </data>
+  <data name="Account active" xml:space="preserve">
+    <value>الحساب نشط</value>
+  </data>
+  <data name="Account details" xml:space="preserve">
+    <value>تفاصيل الحساب</value>
+  </data>
+  <data name="Account details saved." xml:space="preserve">
+    <value>تم حفظ بيانات الحساب.</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Active accounts" xml:space="preserve">
+    <value>الحسابات النشطة</value>
+  </data>
+  <data name="Active products" xml:space="preserve">
+    <value>المنتجات النشطة</value>
+  </data>
+  <data name="Add products, update pricing and stock, or retire a discontinued listing." xml:space="preserve">
+    <value>أضف منتجات أو حدّث الأسعار والمخزون أو أوقف منتجًا.</value>
+  </data>
+  <data name="Add to cart" xml:space="preserve">
+    <value>أضف إلى السلة</value>
+  </data>
+  <data name="Administrator access is required for this operation." xml:space="preserve">
+    <value>تتطلب هذه العملية صلاحية مسؤول.</value>
+  </data>
+  <data name="ADMIN PREVIEW · SAMPLE DATA" xml:space="preserve">
+    <value>معاينة الإدارة · بيانات تجريبية</value>
+  </data>
+  <data name="Administrator alert address" xml:space="preserve">
+    <value>بريد تنبيهات المسؤول</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>المسؤولون</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="All categories" xml:space="preserve">
+    <value>كل الفئات</value>
+  </data>
+  <data name="All messages" xml:space="preserve">
+    <value>كل الرسائل</value>
+  </data>
+  <data name="All order records" xml:space="preserve">
+    <value>كل الطلبات المسجلة</value>
+  </data>
+  <data name="All products" xml:space="preserve">
+    <value>كل المنتجات</value>
+  </data>
+  <data name="All roles" xml:space="preserve">
+    <value>كل الأدوار</value>
+  </data>
+  <data name="All statuses" xml:space="preserve">
+    <value>كل الحالات</value>
+  </data>
+  <data name="An active administrator account already exists." xml:space="preserve">
+    <value>يوجد حساب مسؤول نشط بالفعل.</value>
+  </data>
+  <data name="An order cannot be cancelled after it has shipped." xml:space="preserve">
+    <value>لا يمكن إلغاء الطلب بعد شحنه.</value>
+  </data>
+  <data name="Appearance &amp; language" xml:space="preserve">
+    <value>المظهر واللغة</value>
+  </data>
+  <data name="Arabic" xml:space="preserve">
+    <value>العربية</value>
+  </data>
+  <data name="At least one active administrator must remain." xml:space="preserve">
+    <value>يجب أن يبقى مسؤول نشط واحد على الأقل.</value>
+  </data>
+  <data name="At or below your threshold" xml:space="preserve">
+    <value>عند حد التنبيه أو أقل</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>صوتيات</value>
+  </data>
+  <data name="Available in the store" xml:space="preserve">
+    <value>متاح في المتجر</value>
+  </data>
+  <data name="Back to sign in" xml:space="preserve">
+    <value>العودة لتسجيل الدخول</value>
+  </data>
+  <data name="Banner content" xml:space="preserve">
+    <value>محتوى اللافتة</value>
+  </data>
+  <data name="Banner not found." xml:space="preserve">
+    <value>اللافتة غير موجودة.</value>
+  </data>
+  <data name="Banner subtitle must be 300 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز وصف اللافتة ٣٠٠ حرف.</value>
+  </data>
+  <data name="Banner title" xml:space="preserve">
+    <value>عنوان اللافتة</value>
+  </data>
+  <data name="Banner title is required." xml:space="preserve">
+    <value>عنوان اللافتة مطلوب.</value>
+  </data>
+  <data name="Banner title must be 160 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز عنوان اللافتة ١٦٠ حرفًا.</value>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>ملغي</value>
+  </data>
+  <data name="Cart quantities are invalid." xml:space="preserve">
+    <value>كميات السلة غير صحيحة.</value>
+  </data>
+  <data name="Cash on delivery is the currently available payment method." xml:space="preserve">
+    <value>الدفع عند الاستلام هو وسيلة الدفع المتاحة حاليًا.</value>
+  </data>
+  <data name="Catalog" xml:space="preserve">
+    <value>الكتالوج</value>
+  </data>
+  <data name="Catalog ready to sell" xml:space="preserve">
+    <value>المنتجات المتاحة للبيع</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>الفئة</value>
+  </data>
+  <data name="Category name is required." xml:space="preserve">
+    <value>اسم الفئة مطلوب.</value>
+  </data>
+  <data name="Category name must be 100 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز اسم الفئة ١٠٠ حرف.</value>
+  </data>
+  <data name="Category not found." xml:space="preserve">
+    <value>الفئة غير موجودة.</value>
+  </data>
+  <data name="Check status" xml:space="preserve">
+    <value>فحص الحالة</value>
+  </data>
+  <data name="Choose a valid order status." xml:space="preserve">
+    <value>اختر حالة طلب صحيحة.</value>
+  </data>
+  <data name="Choose an existing product category." xml:space="preserve">
+    <value>اختر فئة منتجات موجودة.</value>
+  </data>
+  <data name="Choose banner image" xml:space="preserve">
+    <value>اختر صورة اللافتة</value>
+  </data>
+  <data name="Choose product image" xml:space="preserve">
+    <value>اختر صورة المنتج</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>مكتمل</value>
+  </data>
+  <data name="Completed orders cannot be changed." xml:space="preserve">
+    <value>لا يمكن تعديل الطلبات المكتملة.</value>
+  </data>
+  <data name="Computers" xml:space="preserve">
+    <value>حواسيب</value>
+  </data>
+  <data name="Configure Brevo" xml:space="preserve">
+    <value>إعداد Brevo</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>تأكيد</value>
+  </data>
+  <data name="Confirm new password" xml:space="preserve">
+    <value>تأكيد كلمة المرور الجديدة</value>
+  </data>
+  <data name="Confirm password" xml:space="preserve">
+    <value>تأكيد كلمة المرور</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>مؤكد</value>
+  </data>
+  <data name="Contact support" xml:space="preserve">
+    <value>اتصل بالدعم</value>
+  </data>
+  <data name="Could not open TechHub data" xml:space="preserve">
+    <value>تعذر فتح بيانات تيك هَب</value>
+  </data>
+  <data name="Create administrator" xml:space="preserve">
+    <value>إنشاء حساب المسؤول</value>
+  </data>
+  <data name="Create an account" xml:space="preserve">
+    <value>إنشاء حساب</value>
+  </data>
+  <data name="Create and edit accounts, reset passwords, and manage role and access status." xml:space="preserve">
+    <value>أنشئ الحسابات وعدّلها وأدر الأدوار وحالة الوصول.</value>
+  </data>
+  <data name="Create customer account" xml:space="preserve">
+    <value>إنشاء حساب عميل</value>
+  </data>
+  <data name="Create or rename category" xml:space="preserve">
+    <value>إنشاء أو إعادة تسمية فئة</value>
+  </data>
+  <data name="Create the first administrator account for this local store." xml:space="preserve">
+    <value>أنشئ حساب المسؤول الأول لهذا المتجر المحلي.</value>
+  </data>
+  <data name="Create your account" xml:space="preserve">
+    <value>أنشئ حسابك</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>عميل</value>
+  </data>
+  <data name="Customer support inbox" xml:space="preserve">
+    <value>صندوق دعم العملاء</value>
+  </data>
+  <data name="Customers" xml:space="preserve">
+    <value>العملاء</value>
+  </data>
+  <data name="Customers &amp; admins" xml:space="preserve">
+    <value>العملاء والمسؤولون</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>داكن</value>
+  </data>
+  <data name="Dark theme" xml:space="preserve">
+    <value>المظهر الداكن</value>
+  </data>
+  <data name="Delete banner" xml:space="preserve">
+    <value>حذف اللافتة</value>
+  </data>
+  <data name="Delete empty category" xml:space="preserve">
+    <value>حذف الفئة الفارغة</value>
+  </data>
+  <data name="Delete this banner?" xml:space="preserve">
+    <value>هل تريد حذف هذه اللافتة؟</value>
+  </data>
+  <data name="Delivery" xml:space="preserve">
+    <value>التوصيل</value>
+  </data>
+  <data name="Delivery address" xml:space="preserve">
+    <value>عنوان التوصيل</value>
+  </data>
+  <data name="Delivery address is required." xml:space="preserve">
+    <value>عنوان التوصيل مطلوب.</value>
+  </data>
+  <data name="Delivery address must be 500 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز عنوان التوصيل ٥٠٠ حرف.</value>
+  </data>
+  <data name="Destination for a one-time test" xml:space="preserve">
+    <value>عنوان تجربة الإرسال</value>
+  </data>
+  <data name="Discover trusted devices, useful accessories, and a simpler way to shop." xml:space="preserve">
+    <value>اكتشف أجهزة موثوقة وملحقات مفيدة وتجربة تسوق أسهل.</value>
+  </data>
+  <data name="EGP" xml:space="preserve">
+    <value>جنيه</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>البريد الإلكتروني</value>
+  </data>
+  <data name="Email address" xml:space="preserve">
+    <value>عنوان البريد الإلكتروني</value>
+  </data>
+  <data name="Email address verified." xml:space="preserve">
+    <value>تم التحقق من البريد الإلكتروني.</value>
+  </data>
+  <data name="Email configuration" xml:space="preserve">
+    <value>إعدادات البريد الإلكتروني</value>
+  </data>
+  <data name="Email is required." xml:space="preserve">
+    <value>البريد الإلكتروني مطلوب.</value>
+  </data>
+  <data name="Email not verified" xml:space="preserve">
+    <value>لم يتم التحقق من البريد</value>
+  </data>
+  <data name="Email reset" xml:space="preserve">
+    <value>استعادة الحساب بالبريد</value>
+  </data>
+  <data name="Email verification" xml:space="preserve">
+    <value>التحقق من البريد الإلكتروني</value>
+  </data>
+  <data name="Email verified" xml:space="preserve">
+    <value>تم التحقق من البريد</value>
+  </data>
+  <data name="English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Enter a delivery address." xml:space="preserve">
+    <value>أدخل عنوان التوصيل.</value>
+  </data>
+  <data name="Enter a valid email address." xml:space="preserve">
+    <value>أدخل بريدًا إلكترونيًا صحيحًا.</value>
+  </data>
+  <data name="Enter an Egyptian mobile number, such as 01012345678." xml:space="preserve">
+    <value>أدخل رقم هاتف محمول مصريًا مثل 01012345678.</value>
+  </data>
+  <data name="Enter the single-use code sent to your inbox." xml:space="preserve">
+    <value>أدخل الرمز لمرة واحدة المرسل إلى بريدك.</value>
+  </data>
+  <data name="Excluding cancelled orders" xml:space="preserve">
+    <value>باستثناء الطلبات الملغاة</value>
+  </data>
+  <data name="Find order, customer, or email" xml:space="preserve">
+    <value>ابحث برقم الطلب أو العميل أو البريد</value>
+  </data>
+  <data name="Find something useful for your setup." xml:space="preserve">
+    <value>اعثر على ما يناسب احتياجاتك التقنية.</value>
+  </data>
+  <data name="Forgot password?" xml:space="preserve">
+    <value>هل نسيت كلمة المرور؟</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>مجاني</value>
+  </data>
+  <data name="Free shipping from (EGP)" xml:space="preserve">
+    <value>شحن مجاني بدءًا من (جنيه)</value>
+  </data>
+  <data name="Full name" xml:space="preserve">
+    <value>الاسم الكامل</value>
+  </data>
+  <data name="If an active account matches that address and mail is configured, a code will arrive shortly." xml:space="preserve">
+    <value>إذا كان هناك حساب نشط بهذا العنوان وكانت خدمة الإرسال مهيأة، فسيصل الرمز قريبًا.</value>
+  </data>
+  <data name="If an active account matches that email and mail is configured, a reset code will arrive shortly." xml:space="preserve">
+    <value>إذا كان هناك حساب نشط بهذا البريد وكانت خدمة الإرسال مهيأة، فسيصل رمز الاستعادة قريبًا.</value>
+  </data>
+  <data name="in stock" xml:space="preserve">
+    <value>متوفر</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>غير نشط</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="Leave the password blank when editing account details." xml:space="preserve">
+    <value>اترك كلمة المرور فارغة عند تعديل بيانات الحساب فقط.</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>فاتح</value>
+  </data>
+  <data name="Light theme" xml:space="preserve">
+    <value>المظهر الفاتح</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>نشط</value>
+  </data>
+  <data name="Local mail service status has not been checked." xml:space="preserve">
+    <value>لم يتم فحص خدمة البريد المحلية بعد.</value>
+  </data>
+  <data name="Local service URL" xml:space="preserve">
+    <value>عنوان الخدمة المحلية</value>
+  </data>
+  <data name="Low stock" xml:space="preserve">
+    <value>مخزون منخفض</value>
+  </data>
+  <data name="Low-stock alert threshold" xml:space="preserve">
+    <value>حد تنبيه المخزون المنخفض</value>
+  </data>
+  <data name="Manage catalog" xml:space="preserve">
+    <value>إدارة الكتالوج</value>
+  </data>
+  <data name="Manage the promotion and artwork shown above the product catalog." xml:space="preserve">
+    <value>أدر العروض والصور الظاهرة أعلى كتالوج المنتجات.</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>الرسالة</value>
+  </data>
+  <data name="Message details" xml:space="preserve">
+    <value>تفاصيل الرسالة</value>
+  </data>
+  <data name="Message is required." xml:space="preserve">
+    <value>الرسالة مطلوبة.</value>
+  </data>
+  <data name="Message must be 4000 characters or fewer." xml:space="preserve">
+    <value>يجب ألا تتجاوز الرسالة ٤٠٠٠ حرف.</value>
+  </data>
+  <data name="Message not found." xml:space="preserve">
+    <value>الرسالة غير موجودة.</value>
+  </data>
+  <data name="Messages inbox" xml:space="preserve">
+    <value>صندوق الرسائل</value>
+  </data>
+  <data name="My account" xml:space="preserve">
+    <value>حسابي</value>
+  </data>
+  <data name="My orders" xml:space="preserve">
+    <value>طلباتي</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+  <data name="Name is required." xml:space="preserve">
+    <value>الاسم مطلوب.</value>
+  </data>
+  <data name="New account" xml:space="preserve">
+    <value>حساب جديد</value>
+  </data>
+  <data name="New banner" xml:space="preserve">
+    <value>لافتة جديدة</value>
+  </data>
+  <data name="New category" xml:space="preserve">
+    <value>فئة جديدة</value>
+  </data>
+  <data name="New category name" xml:space="preserve">
+    <value>اسم فئة جديدة</value>
+  </data>
+  <data name="New message" xml:space="preserve">
+    <value>رسالة جديدة</value>
+  </data>
+  <data name="New password" xml:space="preserve">
+    <value>كلمة مرور جديدة</value>
+  </data>
+  <data name="New password (8–128 characters)" xml:space="preserve">
+    <value>كلمة مرور جديدة (٨–١٢٨ حرفًا)</value>
+  </data>
+  <data name="New password (optional, 8–128 characters)" xml:space="preserve">
+    <value>كلمة مرور جديدة (اختياري، ٨–١٢٨ حرفًا)</value>
+  </data>
+  <data name="New product" xml:space="preserve">
+    <value>منتج جديد</value>
+  </data>
+  <data name="No products matched your search." xml:space="preserve">
+    <value>لا توجد منتجات تطابق بحثك.</value>
+  </data>
+  <data name="One-time verification code" xml:space="preserve">
+    <value>رمز تحقق لمرة واحدة</value>
+  </data>
+  <data name="Open inbox" xml:space="preserve">
+    <value>فتح صندوق الرسائل</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>الطلب</value>
+  </data>
+  <data name="Order not found." xml:space="preserve">
+    <value>الطلب غير موجود.</value>
+  </data>
+  <data name="Order status was saved, but its email could not be sent. Check the local mail service." xml:space="preserve">
+    <value>حُفظت حالة الطلب، لكن تعذر إرسال البريد. تحقق من خدمة البريد المحلية.</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>الطلبات</value>
+  </data>
+  <data name="Orders desk" xml:space="preserve">
+    <value>إدارة الطلبات</value>
+  </data>
+  <data name="out of stock" xml:space="preserve">
+    <value>غير متوفر</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>نظرة عامة</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>كلمة المرور</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>قيد الانتظار</value>
+  </data>
+  <data name="Personal details" xml:space="preserve">
+    <value>البيانات الشخصية</value>
+  </data>
+  <data name="Phone number" xml:space="preserve">
+    <value>رقم الهاتف</value>
+  </data>
+  <data name="Phones" xml:space="preserve">
+    <value>هواتف</value>
+  </data>
+  <data name="Place order" xml:space="preserve">
+    <value>إتمام الطلب</value>
+  </data>
+  <data name="Placed" xml:space="preserve">
+    <value>تاريخ الطلب</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>السعر</value>
+  </data>
+  <data name="Price and stock must be between zero and 1,000,000." xml:space="preserve">
+    <value>يجب أن يكون السعر والمخزون بين صفر و١٬٠٠٠٬٠٠٠.</value>
+  </data>
+  <data name="Price in EGP" xml:space="preserve">
+    <value>السعر بالجنيه المصري</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>قيد التجهيز</value>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>المنتج</value>
+  </data>
+  <data name="Product description" xml:space="preserve">
+    <value>وصف المنتج</value>
+  </data>
+  <data name="Product description is required." xml:space="preserve">
+    <value>وصف المنتج مطلوب.</value>
+  </data>
+  <data name="Product description must be 2000 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز وصف المنتج ٢٠٠٠ حرف.</value>
+  </data>
+  <data name="Product details" xml:space="preserve">
+    <value>تفاصيل المنتج</value>
+  </data>
+  <data name="Product image" xml:space="preserve">
+    <value>صورة المنتج</value>
+  </data>
+  <data name="Product name" xml:space="preserve">
+    <value>اسم المنتج</value>
+  </data>
+  <data name="Product name is required." xml:space="preserve">
+    <value>اسم المنتج مطلوب.</value>
+  </data>
+  <data name="Product name must be 160 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز اسم المنتج ١٦٠ حرفًا.</value>
+  </data>
+  <data name="Product not found." xml:space="preserve">
+    <value>المنتج غير موجود.</value>
+  </data>
+  <data name="Read" xml:space="preserve">
+    <value>مقروء</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="Refresh inbox" xml:space="preserve">
+    <value>تحديث صندوق الرسائل</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>تاريخ التسجيل</value>
+  </data>
+  <data name="Remove / archive" xml:space="preserve">
+    <value>حذف / أرشفة</value>
+  </data>
+  <data name="Repeat new password" xml:space="preserve">
+    <value>أعد كتابة كلمة المرور الجديدة</value>
+  </data>
+  <data name="Repeat password" xml:space="preserve">
+    <value>أعد كتابة كلمة المرور</value>
+  </data>
+  <data name="Replied" xml:space="preserve">
+    <value>تم الرد</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>رد</value>
+  </data>
+  <data name="Reply is required." xml:space="preserve">
+    <value>الرد مطلوب.</value>
+  </data>
+  <data name="Reply must be 4000 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز الرد ٤٠٠٠ حرف.</value>
+  </data>
+  <data name="Reply sent successfully." xml:space="preserve">
+    <value>تم إرسال الرد بنجاح.</value>
+  </data>
+  <data name="Request a single-use code by email, then choose a new password." xml:space="preserve">
+    <value>اطلب رمزًا لمرة واحدة عبر البريد ثم اختر كلمة مرور جديدة.</value>
+  </data>
+  <data name="Reset code" xml:space="preserve">
+    <value>رمز الاستعادة</value>
+  </data>
+  <data name="Reset password" xml:space="preserve">
+    <value>إعادة تعيين كلمة المرور</value>
+  </data>
+  <data name="Reset your password" xml:space="preserve">
+    <value>إعادة تعيين كلمة المرور</value>
+  </data>
+  <data name="Review customer questions and send replies through the secure local mail service." xml:space="preserve">
+    <value>راجع استفسارات العملاء وأرسل الردود عبر خدمة البريد المحلية الآمنة.</value>
+  </data>
+  <data name="Review orders" xml:space="preserve">
+    <value>مراجعة الطلبات</value>
+  </data>
+  <data name="Review purchases and update fulfillment status." xml:space="preserve">
+    <value>راجع الطلبات وحدّث حالة التنفيذ.</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>الدور</value>
+  </data>
+  <data name="Sales" xml:space="preserve">
+    <value>المبيعات</value>
+  </data>
+  <data name="Save account" xml:space="preserve">
+    <value>حفظ الحساب</value>
+  </data>
+  <data name="Save banner" xml:space="preserve">
+    <value>حفظ اللافتة</value>
+  </data>
+  <data name="Save category" xml:space="preserve">
+    <value>حفظ الفئة</value>
+  </data>
+  <data name="Save changes" xml:space="preserve">
+    <value>حفظ التغييرات</value>
+  </data>
+  <data name="Save product" xml:space="preserve">
+    <value>حفظ المنتج</value>
+  </data>
+  <data name="Save settings" xml:space="preserve">
+    <value>حفظ الإعدادات</value>
+  </data>
+  <data name="Search must be 120 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز البحث ١٢٠ حرفًا.</value>
+  </data>
+  <data name="Search name or email" xml:space="preserve">
+    <value>ابحث بالاسم أو البريد</value>
+  </data>
+  <data name="Search products..." xml:space="preserve">
+    <value>ابحث عن المنتجات...</value>
+  </data>
+  <data name="Search sender, subject, or message" xml:space="preserve">
+    <value>ابحث بالمرسل أو الموضوع أو الرسالة</value>
+  </data>
+  <data name="SECURE LOCAL STORE" xml:space="preserve">
+    <value>متجر محلي آمن</value>
+  </data>
+  <data name="Select a banner first." xml:space="preserve">
+    <value>اختر لافتة أولًا.</value>
+  </data>
+  <data name="Select a category first." xml:space="preserve">
+    <value>اختر فئة أولًا.</value>
+  </data>
+  <data name="Select a message first." xml:space="preserve">
+    <value>اختر رسالة أولًا.</value>
+  </data>
+  <data name="Select a product first." xml:space="preserve">
+    <value>اختر منتجًا أولًا.</value>
+  </data>
+  <data name="Select an order to see its items." xml:space="preserve">
+    <value>اختر طلبًا لعرض عناصره.</value>
+  </data>
+  <data name="Send a note to the TechHub team and follow your previous messages." xml:space="preserve">
+    <value>أرسل رسالة إلى فريق تيك هَب وتابع رسائلك السابقة.</value>
+  </data>
+  <data name="Send another code" xml:space="preserve">
+    <value>إرسال رمز آخر</value>
+  </data>
+  <data name="Send email verification code" xml:space="preserve">
+    <value>إرسال رمز التحقق بالبريد</value>
+  </data>
+  <data name="Send message" xml:space="preserve">
+    <value>إرسال الرسالة</value>
+  </data>
+  <data name="Send one test email" xml:space="preserve">
+    <value>إرسال بريد تجريبي</value>
+  </data>
+  <data name="Send reply" xml:space="preserve">
+    <value>إرسال الرد</value>
+  </data>
+  <data name="Send reset code" xml:space="preserve">
+    <value>إرسال رمز الاستعادة</value>
+  </data>
+  <data name="Sent" xml:space="preserve">
+    <value>تاريخ الإرسال</value>
+  </data>
+  <data name="Set an initial password for the new account." xml:space="preserve">
+    <value>عيّن كلمة مرور أولية للحساب الجديد.</value>
+  </data>
+  <data name="Set or replace password" xml:space="preserve">
+    <value>تعيين أو استبدال كلمة المرور</value>
+  </data>
+  <data name="Set up TechHub" xml:space="preserve">
+    <value>إعداد تيك هَب</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>الإعدادات</value>
+  </data>
+  <data name="Settings saved." xml:space="preserve">
+    <value>تم حفظ الإعدادات.</value>
+  </data>
+  <data name="Shipped" xml:space="preserve">
+    <value>تم الشحن</value>
+  </data>
+  <data name="Shipping fee (EGP)" xml:space="preserve">
+    <value>رسوم الشحن (جنيه)</value>
+  </data>
+  <data name="Shop" xml:space="preserve">
+    <value>المتجر</value>
+  </data>
+  <data name="Short description" xml:space="preserve">
+    <value>وصف مختصر</value>
+  </data>
+  <data name="Short subtitle" xml:space="preserve">
+    <value>وصف قصير</value>
+  </data>
+  <data name="Show this banner in the shop" xml:space="preserve">
+    <value>عرض هذه اللافتة في المتجر</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+  <data name="Sign in is required for this operation." xml:space="preserve">
+    <value>يجب تسجيل الدخول لتنفيذ هذه العملية.</value>
+  </data>
+  <data name="Sign in to your account to continue." xml:space="preserve">
+    <value>سجّل الدخول إلى حسابك للمتابعة.</value>
+  </data>
+  <data name="Sign out" xml:space="preserve">
+    <value>تسجيل الخروج</value>
+  </data>
+  <data name="Start service" xml:space="preserve">
+    <value>بدء الخدمة</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>الحالة</value>
+  </data>
+  <data name="Stock" xml:space="preserve">
+    <value>المخزون</value>
+  </data>
+  <data name="Stop service" xml:space="preserve">
+    <value>إيقاف الخدمة</value>
+  </data>
+  <data name="Store configuration" xml:space="preserve">
+    <value>إعدادات المتجر</value>
+  </data>
+  <data name="Store shipping rules and connect the desktop app to its private local mail service." xml:space="preserve">
+    <value>أدر الشحن واربط التطبيق بخدمة البريد المحلية.</value>
+  </data>
+  <data name="Storefront banners" xml:space="preserve">
+    <value>لافتات المتجر</value>
+  </data>
+  <data name="Street, building, city" xml:space="preserve">
+    <value>الشارع، المبنى، المدينة</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>الموضوع</value>
+  </data>
+  <data name="Subject is required." xml:space="preserve">
+    <value>الموضوع مطلوب.</value>
+  </data>
+  <data name="Subject must be 180 characters or fewer." xml:space="preserve">
+    <value>يجب ألا يتجاوز الموضوع ١٨٠ حرفًا.</value>
+  </data>
+  <data name="Subtitle" xml:space="preserve">
+    <value>الوصف</value>
+  </data>
+  <data name="Subtotal" xml:space="preserve">
+    <value>المجموع الفرعي</value>
+  </data>
+  <data name="Subtotal: 0.00 EGP" xml:space="preserve">
+    <value>المجموع الفرعي: ٠٫٠٠ جنيه</value>
+  </data>
+  <data name="TechHub" xml:space="preserve">
+    <value>تيك هَب</value>
+  </data>
+  <data name="Technology&#xA;that fits your day." xml:space="preserve">
+    <value>تقنية
+تناسب يومك.</value>
+  </data>
+  <data name="Technology that fits your day." xml:space="preserve">
+    <value>تقنية تناسب يومك.</value>
+  </data>
+  <data name="The account is inactive or no longer exists." xml:space="preserve">
+    <value>الحساب غير نشط أو لم يعد موجودًا.</value>
+  </data>
+  <data name="The account session is no longer valid. Sign in again." xml:space="preserve">
+    <value>انتهت صلاحية الجلسة. سجّل الدخول مجددًا.</value>
+  </data>
+  <data name="The administrator role is missing from the database." xml:space="preserve">
+    <value>دور المسؤول غير موجود في قاعدة البيانات.</value>
+  </data>
+  <data name="The code could not be sent. Check the local mail service or try again later." xml:space="preserve">
+    <value>تعذر إرسال الرمز. تحقق من خدمة البريد المحلية أو حاول لاحقًا.</value>
+  </data>
+  <data name="The customer role is missing from the database." xml:space="preserve">
+    <value>دور العميل غير موجود في قاعدة البيانات.</value>
+  </data>
+  <data name="The operation could not be completed. Please try again. Diagnostic details were saved locally." xml:space="preserve">
+    <value>تعذر إكمال العملية. حاول مرة أخرى. حُفظت التفاصيل التشخيصية محليًا.</value>
+  </data>
+  <data name="The passwords do not match." xml:space="preserve">
+    <value>كلمتا المرور غير متطابقتين.</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>المظهر</value>
+  </data>
+  <data name="There is not enough stock for another item." xml:space="preserve">
+    <value>المخزون لا يكفي لإضافة قطعة أخرى.</value>
+  </data>
+  <data name="This email is already registered." xml:space="preserve">
+    <value>هذا البريد الإلكتروني مسجل بالفعل.</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>العنوان</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>الإجمالي</value>
+  </data>
+  <data name="Track your recent TechHub purchases." xml:space="preserve">
+    <value>تابع مشترياتك الأخيرة من تيك هَب.</value>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>لم تتم الإجابة</value>
+  </data>
+  <data name="Unread messages" xml:space="preserve">
+    <value>الرسائل غير المقروءة</value>
+  </data>
+  <data name="Unread only" xml:space="preserve">
+    <value>غير المقروءة فقط</value>
+  </data>
+  <data name="Update status" xml:space="preserve">
+    <value>تحديث الحالة</value>
+  </data>
+  <data name="Update your name and contact details. A new password is optional." xml:space="preserve">
+    <value>حدّث اسمك وبيانات الاتصال. تغيير كلمة المرور اختياري.</value>
+  </data>
+  <data name="Use 8 to 128 characters, including a letter and a number." xml:space="preserve">
+    <value>استخدم من ٨ إلى ١٢٨ حرفًا مع حرف ورقم على الأقل.</value>
+  </data>
+  <data name="Use My account to change your own password." xml:space="preserve">
+    <value>استخدم صفحة حسابي لتغيير كلمة مرورك.</value>
+  </data>
+  <data name="Use the email address linked to your account." xml:space="preserve">
+    <value>استخدم البريد الإلكتروني المرتبط بحسابك.</value>
+  </data>
+  <data name="Useful tech, thoughtfully chosen." xml:space="preserve">
+    <value>تقنية مفيدة مختارة بعناية.</value>
+  </data>
+  <data name="User not found." xml:space="preserve">
+    <value>المستخدم غير موجود.</value>
+  </data>
+  <data name="Users &amp; access" xml:space="preserve">
+    <value>المستخدمون والصلاحيات</value>
+  </data>
+  <data name="Verification code" xml:space="preserve">
+    <value>رمز التحقق</value>
+  </data>
+  <data name="Verified" xml:space="preserve">
+    <value>تم التحقق</value>
+  </data>
+  <data name="Verified sender email" xml:space="preserve">
+    <value>بريد المرسل المعتمد</value>
+  </data>
+  <data name="Verified sender name" xml:space="preserve">
+    <value>اسم المرسل المعتمد</value>
+  </data>
+  <data name="Verify address" xml:space="preserve">
+    <value>تأكيد العنوان</value>
+  </data>
+  <data name="Verify email address" xml:space="preserve">
+    <value>تحقق من البريد الإلكتروني</value>
+  </data>
+  <data name="Verify your email" xml:space="preserve">
+    <value>تحقق من بريدك الإلكتروني</value>
+  </data>
+  <data name="Welcome to TechHub" xml:space="preserve">
+    <value>مرحبًا بك في تيك هَب</value>
+  </data>
+  <data name="What do you need help with?" xml:space="preserve">
+    <value>ما موضوع طلب المساعدة؟</value>
+  </data>
+  <data name="Write a message first." xml:space="preserve">
+    <value>اكتب رسالة أولًا.</value>
+  </data>
+  <data name="Write a reply first." xml:space="preserve">
+    <value>اكتب ردًا أولًا.</value>
+  </data>
+  <data name="You can only verify your own email address." xml:space="preserve">
+    <value>يمكنك التحقق من بريدك الإلكتروني فقط.</value>
+  </data>
+  <data name="You cannot deactivate your own account." xml:space="preserve">
+    <value>لا يمكنك إلغاء تنشيط حسابك بنفسك.</value>
+  </data>
+  <data name="You cannot update this message." xml:space="preserve">
+    <value>لا يمكنك تحديث هذه الرسالة.</value>
+  </data>
+  <data name="You cannot view these messages." xml:space="preserve">
+    <value>لا يمكنك عرض هذه الرسائل.</value>
+  </data>
+  <data name="You cannot view this order." xml:space="preserve">
+    <value>لا يمكنك عرض هذا الطلب.</value>
+  </data>
+  <data name="you@example.com" xml:space="preserve">
+    <value>you@example.com</value>
+  </data>
+  <data name="Your account was updated." xml:space="preserve">
+    <value>تم تحديث حسابك.</value>
+  </data>
+  <data name="Your cart" xml:space="preserve">
+    <value>سلة التسوق</value>
+  </data>
+  <data name="Your cart is empty" xml:space="preserve">
+    <value>سلة التسوق فارغة</value>
+  </data>
+  <data name="Your cart is empty&#xA;&#xA;Choose a product and tap Add to cart." xml:space="preserve">
+    <value>سلة التسوق فارغة
+
+اختر منتجًا واضغط أضف إلى السلة.</value>
+  </data>
+  <data name="Your cart is empty." xml:space="preserve">
+    <value>سلة التسوق فارغة.</value>
+  </data>
+  <data name="Your contact and delivery details stay in the local TechHub database." xml:space="preserve">
+    <value>تُحفظ بيانات الاتصال والتوصيل في قاعدة بيانات تيك هَب المحلية.</value>
+  </data>
+  <data name="Your full name" xml:space="preserve">
+    <value>الاسم الكامل</value>
+  </data>
+  <data name="Your message was saved to the TechHub inbox." xml:space="preserve">
+    <value>حُفظت رسالتك في صندوق رسائل تيك هَب.</value>
+  </data>
+  <data name="Your password" xml:space="preserve">
+    <value>كلمة المرور</value>
+  </data>
+  <data name="Your TechHub workspace" xml:space="preserve">
+    <value>مساحة عمل تيك هَب</value>
+  </data>
+  <data name="العربية" xml:space="preserve">
+    <value>العربية</value>
+  </data>
+  <data name="TechHub | Everyday technology" xml:space="preserve">
+    <value>تيك هَب | تقنية لكل يوم</value>
+  </data>
+  <data name="Everyday technology" xml:space="preserve">
+    <value>تقنية لكل يوم</value>
+  </data>
+  <data name="Your display preferences could not be saved. The change will last until the application closes." xml:space="preserve">
+    <value>تعذر حفظ تفضيلات العرض. سيظل التغيير ساريًا حتى إغلاق التطبيق.</value>
+  </data>
+  <data name="Cash on delivery" xml:space="preserve">
+    <value>الدفع عند الاستلام</value>
+  </data>
+  <data name="Administrator" xml:space="preserve">
+    <value>مسؤول</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>جديد</value>
+  </data>
+<data name="Show password"><value>إظهار كلمة المرور</value></data><data name="Hide password"><value>إخفاء كلمة المرور</value></data><data name="Confirm initial / replacement password"><value>تأكيد كلمة المرور الأولية أو الجديدة</value></data><data name="Initial / replacement password (8–128 characters)"><value>كلمة مرور أولية أو جديدة (٨–١٢٨ حرفًا)</value></data><data name="Destination for one test email"><value>عنوان بريد تجريبي</value></data><data name="Paste the reset code"><value>الصق رمز الاستعادة</value></data><data name="Received:"><value>تاريخ الاستلام:</value></data><data name="From:"><value>من:</value></data><data name="Subject:"><value>الموضوع:</value></data><data name="Status:"><value>الحالة:</value></data><data name="TechHub could not open its local data"><value>تعذر على تيك هَب فتح بياناته المحلية</value></data><data name="Close other TechHub instances, verify that the data folder is writable, and try again. TechHub did not delete or reset the database."><value>أغلق نوافذ تيك هَب الأخرى، وتحقق من إمكانية الكتابة في مجلد البيانات، ثم حاول مجددًا. لم يحذف تيك هَب قاعدة البيانات أو يعِد ضبطها.</value></data><data name="Diagnostic details were recorded locally."><value>حُفظت التفاصيل التشخيصية محليًا.</value></data><data name="Complete the setup in the opened service window, then check status."><value>أكمل الإعداد في نافذة الخدمة المفتوحة، ثم افحص الحالة.</value></data><data name="Start requested. Check status in a moment."><value>تم طلب البدء. افحص الحالة بعد قليل.</value></data><data name="Stop requested."><value>تم طلب الإيقاف.</value></data><data name="Subtotal: {0} EGP | Delivery: {1} | Total: {2} EGP"><value>المجموع الفرعي: {0} جنيه | التوصيل: {1} | الإجمالي: {2} جنيه</value></data><data name="{0} EGP · {1} in stock"><value>{0} جنيه · متوفر بالمخزون: {1}</value></data><data name="{0} EGP · out of stock"><value>{0} جنيه · غير متوفر</value></data><data name="From: {0} &lt;{1}&gt; | Received: {2:g} | Subject: {3} | Status: {4} | {5}"><value>من: {0} &lt;{1}&gt; | تاريخ الاستلام: {2:g} | الموضوع: {3} | الحالة: {4} | {5}</value></data><data name="A confirmation email was sent."><value>تم إرسال رسالة تأكيد بالبريد الإلكتروني.</value></data><data name="Email confirmation is unavailable until the local mail service is configured."><value>تأكيد البريد الإلكتروني غير متاح حتى إعداد خدمة البريد المحلية.</value></data><data name="Order {0} was placed. Total: {1:N2} EGP."><value>تم تسجيل الطلب {0}. الإجمالي: {1:N2} جنيه.</value></data><data name="Subtotal: {0:N2} EGP | Delivery: Free | Total: {1:N2} EGP"><value>المجموع الفرعي: {0:N2} جنيه | التوصيل: مجاني | الإجمالي: {1:N2} جنيه</value></data><data name="Subtotal: {0:N2} EGP | Delivery: {1:N2} EGP | Total: {2:N2} EGP"><value>المجموع الفرعي: {0:N2} جنيه | التوصيل: {1:N2} جنيه | الإجمالي: {2:N2} جنيه</value></data><data name="{0:N2} EGP · {1} in stock"><value>{0:N2} جنيه · متوفر بالمخزون: {1}</value></data><data name="{0:N2} EGP · out of stock"><value>{0:N2} جنيه · غير متوفر</value></data><data name="Account not found."><value>الحساب غير موجود.</value></data><data name="The verification code is invalid or expired."><value>رمز التحقق غير صالح أو انتهت صلاحيته.</value></data><data name="The reset code is invalid or expired."><value>رمز الاستعادة غير صالح أو انتهت صلاحيته.</value></data><data name="A cancelled order cannot be confirmed."><value>لا يمكن تأكيد طلب ملغي.</value></data><data name="Move or remove this category's products before deleting the category."><value>انقل منتجات هذه الفئة أو أزلها قبل حذف الفئة.</value></data><data name="A cancelled order cannot be reopened; place a new order instead."><value>لا يمكن إعادة فتح طلب ملغي؛ أنشئ طلبًا جديدًا.</value></data><data name="Use My account to manage your own profile; your role cannot be changed here."><value>استخدم حسابي لإدارة ملفك؛ لا يمكن تغيير دورك من هنا.</value></data><data name="Use My account to edit your own profile or password."><value>استخدم حسابي لتعديل ملفك أو كلمة مرورك.</value></data><data name="Use My account to edit your own profile; your access cannot be changed here."><value>استخدم حسابي لتعديل ملفك؛ لا يمكن تغيير صلاحياتك من هنا.</value></data><data name="Shipping and stock settings are outside their allowed ranges."><value>رسوم الشحن وحد المخزون خارج النطاق المسموح.</value></data><data name="Email service must use the local address http://127.0.0.1:47831/email."><value>يجب أن تستخدم خدمة البريد العنوان المحلي http://127.0.0.1:47831/email.</value></data><data name="The reply was not sent. Check the local mail proxy and sender settings, then try again."><value>لم يتم إرسال الرد. تحقق من وسيط البريد المحلي وإعدادات المرسل، ثم حاول مجددًا.</value></data><data name="Choose a JPG or PNG image."><value>اختر صورة بصيغة JPG أو PNG.</value></data><data name="Image paths must refer to the TechHub image store."><value>يجب أن تشير مسارات الصور إلى مخزن صور تيك هَب.</value></data><data name="Customer accounts only."><value>حسابات العملاء فقط.</value></data><data name="Not enough stock for {0}."><value>المخزون لا يكفي للمنتج {0}.</value></data><data name="{0} is unavailable."><value>المنتج {0} غير متاح.</value></data><data name="Select an existing account first."><value>اختر حسابًا موجودًا أولًا.</value></data><data name="Enter a replacement password first."><value>أدخل كلمة المرور الجديدة أولًا.</value></data><data name="Password reset. Share the replacement password with the user securely."><value>تمت إعادة تعيين كلمة المرور. أرسل كلمة المرور الجديدة للمستخدم بطريقة آمنة.</value></data><data name="Verification code sent."><value>تم إرسال رمز التحقق.</value></data><data name="The address is already verified, or mail is unavailable / rate limited."><value>تم التحقق من العنوان بالفعل أو أن خدمة البريد غير متاحة أو تجاوزت حد الإرسال.</value></data><data name="Your account was created. Email verification is waiting for the local mail service setup."><value>تم إنشاء حسابك. ينتظر التحقق من البريد إعداد خدمة البريد المحلية.</value></data><data name="Delete the empty category?"><value>هل تريد حذف الفئة الفارغة؟</value></data><data name="Remove this product? Products with order history will be archived."><value>هل تريد إزالة المنتج؟ ستتم أرشفة المنتجات التي لها سجل طلبات.</value></data><data name="No records to display."><value>لا توجد سجلات لعرضها.</value></data><data name="Orders table"><value>جدول الطلبات</value></data><data name="Products table"><value>جدول المنتجات</value></data><data name="Users table"><value>جدول المستخدمين</value></data><data name="Messages table"><value>جدول الرسائل</value></data><data name="Support messages table"><value>جدول رسائل الدعم</value></data><data name="Remove one item"><value>إزالة قطعة واحدة</value></data><data name="Messages inbox · {0}"><value>صندوق الرسائل · {0}</value></data><data name="Banners table"><value>جدول اللافتات</value></data><data name="The configured email endpoint is not the local TechHub service."><value>عنوان البريد المضبوط ليس خدمة تيك هَب المحلية.</value></data><data name="Local mail service is running."><value>خدمة البريد المحلية تعمل.</value></data><data name="Local mail service responded with {0}."><value>استجابت خدمة البريد المحلية بالرمز {0}.</value></data><data name="Status check cancelled."><value>تم إلغاء فحص الحالة.</value></data><data name="Local mail service is not running."><value>خدمة البريد المحلية لا تعمل.</value></data><data name="The local mail service is not configured."><value>خدمة البريد المحلية غير مهيأة.</value></data><data name="Set the local proxy URL to http://127.0.0.1:47831/email."><value>اضبط عنوان وسيط البريد المحلي على http://127.0.0.1:47831/email.</value></data><data name="Configure the local mail service and Brevo API key first."><value>هيّئ خدمة البريد المحلية ومفتاح Brevo أولًا.</value></data><data name="Add the verified Brevo sender email in Settings."><value>أضف بريد المرسل المعتمد في الإعدادات.</value></data><data name="Local mail service authentication failed. Reconfigure the local service."><value>فشل التحقق من خدمة البريد المحلية. أعد تهيئة الخدمة.</value></data><data name="Brevo rejected the message or could not be reached."><value>رفضت Brevo الرسالة أو تعذر الوصول إليها.</value></data><data name="Brevo did not respond before the delivery timeout."><value>لم تستجب Brevo قبل انتهاء مهلة الإرسال.</value></data><data name="Loading store metrics…"><value>جارٍ تحميل ملخص المتجر…</value></data><data name="Refresh overview"><value>تحديث النظرة العامة</value></data><data name="From"><value>المرسل</value></data><data name="Your password was changed. Sign in with your new password."><value>تم تغيير كلمة المرور. سجّل الدخول بكلمة المرور الجديدة.</value></data><data name="Order {0}: {1}"><value>الطلب {0}: {1}</value></data><data name="Phone"><value>الهاتف</value></data>
+  <data name="A separate SQLite database for direct ADO.NET CRUD, parameters and transaction rollback." xml:space="preserve"><value>قاعدة SQLite منفصلة لعمليات ADO.NET المباشرة والإدراج والاستعلام والتحديث والحذف والتراجع عن المعاملة.</value></data>
+  <data name="Isolated ADO.NET sample record" xml:space="preserve"><value>سجل تجريبي معزول لـ ADO.NET</value></data>
+
+
+  <data name="Insert sample" xml:space="preserve"><value>إدراج عينة</value></data>
+  <data name="Update selected" xml:space="preserve"><value>تحديث المحدد</value></data>
+  <data name="Delete selected demo row" xml:space="preserve"><value>حذف السجل التجريبي المحدد</value></data>
+  <data name="Demonstrate rollback" xml:space="preserve"><value>عرض التراجع عن المعاملة</value></data>
+  <data name="Refresh from SQLite" xml:space="preserve"><value>إعادة القراءة من SQLite</value></data>
+
+
+  <data name="Records were read again from SQLite." xml:space="preserve"><value>تمت قراءة السجلات مجددًا من SQLite.</value></data>
+  <data name="Inserted row {0} and committed it to the isolated SQLite database." xml:space="preserve"><value>تم إدراج السجل {0} وحفظه في قاعدة SQLite المعزولة.</value></data>
+  <data name="Updated row {0} and committed the changes to SQLite." xml:space="preserve"><value>تم تحديث السجل {0} وحفظ التغييرات في SQLite.</value></data>
+
+  <data name="Deleted demonstration row {0}; no TechHub store records were addressed." xml:space="preserve"><value>تم حذف السجل التجريبي {0}؛ لم يتم التعامل مع أي سجلات للمتجر.</value></data>
+  <data name="Inserted row {0} inside a transaction, rolled it back, and verified it is absent." xml:space="preserve"><value>أُدرج السجل {0} داخل معاملة ثم تم التراجع عنها والتحقق من غيابه.</value></data>
+  <data name="SQLite could not complete the demo operation (error {0}). See the local diagnostic log." xml:space="preserve"><value>تعذر على SQLite إكمال العملية التجريبية (الخطأ {0}). راجع سجل التشخيص المحلي.</value></data>
+
+
+
+
+  <data name="Select a demonstration record first." xml:space="preserve"><value>حدد سجلًا تجريبيًا أولًا.</value></data>
+  <data name="The selected demonstration record no longer exists." xml:space="preserve"><value>لم يعد السجل التجريبي المحدد موجودًا.</value></data>
+  <data name="Rollback verification failed: the temporary row is still present." xml:space="preserve"><value>فشل التحقق من التراجع: ما زال السجل المؤقت موجودًا.</value></data>
+  <data name="This row is inserted inside a transaction, then rolled back." xml:space="preserve"><value>يُدرج هذا السجل داخل معاملة ثم يتم التراجع عنها.</value></data>
+
+  <data name="Notes" xml:space="preserve"><value>ملاحظات</value></data>
+  <data name="Created (UTC)" xml:space="preserve"><value>تاريخ الإنشاء (UTC)</value></data>  <data name="Password must be 8–128 characters and include at least one letter and one number." xml:space="preserve">
+    <value>كلمة المرور يجب أن تكون من 8 إلى 128 حرفًا، وتحتوي على حرف واحد ورقم واحد على الأقل.</value>
+  </data>
+  <data name="This email is already registered. Please log in or use another email address." xml:space="preserve">
+    <value>هذا البريد الإلكتروني مسجل بالفعل. يمكنك تسجيل الدخول أو استخدام بريد إلكتروني آخر.</value>
+  </data>
+  <data name="Registration could not be completed. Please review your details and try again." xml:space="preserve">
+    <value>تعذر إكمال التسجيل. يرجى مراجعة بياناتك والمحاولة مرة أخرى.</value>
+  </data>
+</root>

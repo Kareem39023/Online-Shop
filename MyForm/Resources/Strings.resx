@@ -1,0 +1,977 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="8–128 characters, including a letter and number" xml:space="preserve">
+    <value>8–128 characters, including a letter and number</value>
+  </data>
+  <data name="A better everyday setup" xml:space="preserve">
+    <value>A better everyday setup</value>
+  </data>
+  <data name="A category with this name already exists." xml:space="preserve">
+    <value>A category with this name already exists.</value>
+  </data>
+  <data name="A live view of the TechHub store and the work that needs attention." xml:space="preserve">
+    <value>A live view of the TechHub store and the work that needs attention.</value>
+  </data>
+  <data name="Accessories" xml:space="preserve">
+    <value>Accessories</value>
+  </data>
+  <data name="Account active" xml:space="preserve">
+    <value>Account active</value>
+  </data>
+  <data name="Account details" xml:space="preserve">
+    <value>Account details</value>
+  </data>
+  <data name="Account details saved." xml:space="preserve">
+    <value>Account details saved.</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Active accounts" xml:space="preserve">
+    <value>Active accounts</value>
+  </data>
+  <data name="Active products" xml:space="preserve">
+    <value>Active products</value>
+  </data>
+  <data name="Add products, update pricing and stock, or retire a discontinued listing." xml:space="preserve">
+    <value>Add products, update pricing and stock, or retire a discontinued listing.</value>
+  </data>
+  <data name="Add to cart" xml:space="preserve">
+    <value>Add to cart</value>
+  </data>
+  <data name="Administrator access is required for this operation." xml:space="preserve">
+    <value>Administrator access is required for this operation.</value>
+  </data>
+  <data name="ADMIN PREVIEW · SAMPLE DATA" xml:space="preserve">
+    <value>ADMIN PREVIEW · SAMPLE DATA</value>
+  </data>
+  <data name="Administrator alert address" xml:space="preserve">
+    <value>Administrator alert address</value>
+  </data>
+  <data name="Administrators" xml:space="preserve">
+    <value>Administrators</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="All categories" xml:space="preserve">
+    <value>All categories</value>
+  </data>
+  <data name="All messages" xml:space="preserve">
+    <value>All messages</value>
+  </data>
+  <data name="All order records" xml:space="preserve">
+    <value>All order records</value>
+  </data>
+  <data name="All products" xml:space="preserve">
+    <value>All products</value>
+  </data>
+  <data name="All roles" xml:space="preserve">
+    <value>All roles</value>
+  </data>
+  <data name="All statuses" xml:space="preserve">
+    <value>All statuses</value>
+  </data>
+  <data name="An active administrator account already exists." xml:space="preserve">
+    <value>An active administrator account already exists.</value>
+  </data>
+  <data name="An order cannot be cancelled after it has shipped." xml:space="preserve">
+    <value>An order cannot be cancelled after it has shipped.</value>
+  </data>
+  <data name="Appearance &amp; language" xml:space="preserve">
+    <value>Appearance &amp; language</value>
+  </data>
+  <data name="Arabic" xml:space="preserve">
+    <value>Arabic</value>
+  </data>
+  <data name="At least one active administrator must remain." xml:space="preserve">
+    <value>At least one active administrator must remain.</value>
+  </data>
+  <data name="At or below your threshold" xml:space="preserve">
+    <value>At or below your threshold</value>
+  </data>
+  <data name="Audio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="Available in the store" xml:space="preserve">
+    <value>Available in the store</value>
+  </data>
+  <data name="Back to sign in" xml:space="preserve">
+    <value>Back to sign in</value>
+  </data>
+  <data name="Banner content" xml:space="preserve">
+    <value>Banner content</value>
+  </data>
+  <data name="Banner not found." xml:space="preserve">
+    <value>Banner not found.</value>
+  </data>
+  <data name="Banner subtitle must be 300 characters or fewer." xml:space="preserve">
+    <value>Banner subtitle must be 300 characters or fewer.</value>
+  </data>
+  <data name="Banner title" xml:space="preserve">
+    <value>Banner title</value>
+  </data>
+  <data name="Banner title is required." xml:space="preserve">
+    <value>Banner title is required.</value>
+  </data>
+  <data name="Banner title must be 160 characters or fewer." xml:space="preserve">
+    <value>Banner title must be 160 characters or fewer.</value>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="Cart quantities are invalid." xml:space="preserve">
+    <value>Cart quantities are invalid.</value>
+  </data>
+  <data name="Cash on delivery is the currently available payment method." xml:space="preserve">
+    <value>Cash on delivery is the currently available payment method.</value>
+  </data>
+  <data name="Catalog" xml:space="preserve">
+    <value>Catalog</value>
+  </data>
+  <data name="Catalog ready to sell" xml:space="preserve">
+    <value>Catalog ready to sell</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="Category name is required." xml:space="preserve">
+    <value>Category name is required.</value>
+  </data>
+  <data name="Category name must be 100 characters or fewer." xml:space="preserve">
+    <value>Category name must be 100 characters or fewer.</value>
+  </data>
+  <data name="Category not found." xml:space="preserve">
+    <value>Category not found.</value>
+  </data>
+  <data name="Check status" xml:space="preserve">
+    <value>Check status</value>
+  </data>
+  <data name="Choose a valid order status." xml:space="preserve">
+    <value>Choose a valid order status.</value>
+  </data>
+  <data name="Choose an existing product category." xml:space="preserve">
+    <value>Choose an existing product category.</value>
+  </data>
+  <data name="Choose banner image" xml:space="preserve">
+    <value>Choose banner image</value>
+  </data>
+  <data name="Choose product image" xml:space="preserve">
+    <value>Choose product image</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Completed</value>
+  </data>
+  <data name="Completed orders cannot be changed." xml:space="preserve">
+    <value>Completed orders cannot be changed.</value>
+  </data>
+  <data name="Computers" xml:space="preserve">
+    <value>Computers</value>
+  </data>
+  <data name="Configure Brevo" xml:space="preserve">
+    <value>Configure Brevo</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="Confirm new password" xml:space="preserve">
+    <value>Confirm new password</value>
+  </data>
+  <data name="Confirm password" xml:space="preserve">
+    <value>Confirm password</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Confirmed</value>
+  </data>
+  <data name="Contact support" xml:space="preserve">
+    <value>Contact support</value>
+  </data>
+  <data name="Could not open TechHub data" xml:space="preserve">
+    <value>Could not open TechHub data</value>
+  </data>
+  <data name="Create administrator" xml:space="preserve">
+    <value>Create administrator</value>
+  </data>
+  <data name="Create an account" xml:space="preserve">
+    <value>Create an account</value>
+  </data>
+  <data name="Create and edit accounts, reset passwords, and manage role and access status." xml:space="preserve">
+    <value>Create and edit accounts, reset passwords, and manage role and access status.</value>
+  </data>
+  <data name="Create customer account" xml:space="preserve">
+    <value>Create customer account</value>
+  </data>
+  <data name="Create or rename category" xml:space="preserve">
+    <value>Create or rename category</value>
+  </data>
+  <data name="Create the first administrator account for this local store." xml:space="preserve">
+    <value>Create the first administrator account for this local store.</value>
+  </data>
+  <data name="Create your account" xml:space="preserve">
+    <value>Create your account</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>Customer</value>
+  </data>
+  <data name="Customer support inbox" xml:space="preserve">
+    <value>Customer support inbox</value>
+  </data>
+  <data name="Customers" xml:space="preserve">
+    <value>Customers</value>
+  </data>
+  <data name="Customers &amp; admins" xml:space="preserve">
+    <value>Customers &amp; admins</value>
+  </data>
+  <data name="Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Dark theme" xml:space="preserve">
+    <value>Dark theme</value>
+  </data>
+  <data name="Delete banner" xml:space="preserve">
+    <value>Delete banner</value>
+  </data>
+  <data name="Delete empty category" xml:space="preserve">
+    <value>Delete empty category</value>
+  </data>
+  <data name="Delete this banner?" xml:space="preserve">
+    <value>Delete this banner?</value>
+  </data>
+  <data name="Delivery" xml:space="preserve">
+    <value>Delivery</value>
+  </data>
+  <data name="Delivery address" xml:space="preserve">
+    <value>Delivery address</value>
+  </data>
+  <data name="Delivery address is required." xml:space="preserve">
+    <value>Delivery address is required.</value>
+  </data>
+  <data name="Delivery address must be 500 characters or fewer." xml:space="preserve">
+    <value>Delivery address must be 500 characters or fewer.</value>
+  </data>
+  <data name="Destination for a one-time test" xml:space="preserve">
+    <value>Destination for a one-time test</value>
+  </data>
+  <data name="Discover trusted devices, useful accessories, and a simpler way to shop." xml:space="preserve">
+    <value>Discover trusted devices, useful accessories, and a simpler way to shop.</value>
+  </data>
+  <data name="EGP" xml:space="preserve">
+    <value>EGP</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Email address" xml:space="preserve">
+    <value>Email address</value>
+  </data>
+  <data name="Email address verified." xml:space="preserve">
+    <value>Email address verified.</value>
+  </data>
+  <data name="Email configuration" xml:space="preserve">
+    <value>Email configuration</value>
+  </data>
+  <data name="Email is required." xml:space="preserve">
+    <value>Email is required.</value>
+  </data>
+  <data name="Email not verified" xml:space="preserve">
+    <value>Email not verified</value>
+  </data>
+  <data name="Email reset" xml:space="preserve">
+    <value>Email reset</value>
+  </data>
+  <data name="Email verification" xml:space="preserve">
+    <value>Email verification</value>
+  </data>
+  <data name="Email verified" xml:space="preserve">
+    <value>Email verified</value>
+  </data>
+  <data name="English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Enter a delivery address." xml:space="preserve">
+    <value>Enter a delivery address.</value>
+  </data>
+  <data name="Enter a valid email address." xml:space="preserve">
+    <value>Enter a valid email address.</value>
+  </data>
+  <data name="Enter an Egyptian mobile number, such as 01012345678." xml:space="preserve">
+    <value>Enter an Egyptian mobile number, such as 01012345678.</value>
+  </data>
+  <data name="Enter the single-use code sent to your inbox." xml:space="preserve">
+    <value>Enter the single-use code sent to your inbox.</value>
+  </data>
+  <data name="Excluding cancelled orders" xml:space="preserve">
+    <value>Excluding cancelled orders</value>
+  </data>
+  <data name="Find order, customer, or email" xml:space="preserve">
+    <value>Find order, customer, or email</value>
+  </data>
+  <data name="Find something useful for your setup." xml:space="preserve">
+    <value>Find something useful for your setup.</value>
+  </data>
+  <data name="Forgot password?" xml:space="preserve">
+    <value>Forgot password?</value>
+  </data>
+  <data name="Free" xml:space="preserve">
+    <value>Free</value>
+  </data>
+  <data name="Free shipping from (EGP)" xml:space="preserve">
+    <value>Free shipping from (EGP)</value>
+  </data>
+  <data name="Full name" xml:space="preserve">
+    <value>Full name</value>
+  </data>
+  <data name="If an active account matches that address and mail is configured, a code will arrive shortly." xml:space="preserve">
+    <value>If an active account matches that address and mail is configured, a code will arrive shortly.</value>
+  </data>
+  <data name="If an active account matches that email and mail is configured, a reset code will arrive shortly." xml:space="preserve">
+    <value>If an active account matches that email and mail is configured, a reset code will arrive shortly.</value>
+  </data>
+  <data name="in stock" xml:space="preserve">
+    <value>in stock</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Leave the password blank when editing account details." xml:space="preserve">
+    <value>Leave the password blank when editing account details.</value>
+  </data>
+  <data name="Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Light theme" xml:space="preserve">
+    <value>Light theme</value>
+  </data>
+  <data name="Live" xml:space="preserve">
+    <value>Live</value>
+  </data>
+  <data name="Local mail service status has not been checked." xml:space="preserve">
+    <value>Local mail service status has not been checked.</value>
+  </data>
+  <data name="Local service URL" xml:space="preserve">
+    <value>Local service URL</value>
+  </data>
+  <data name="Low stock" xml:space="preserve">
+    <value>Low stock</value>
+  </data>
+  <data name="Low-stock alert threshold" xml:space="preserve">
+    <value>Low-stock alert threshold</value>
+  </data>
+  <data name="Manage catalog" xml:space="preserve">
+    <value>Manage catalog</value>
+  </data>
+  <data name="Manage the promotion and artwork shown above the product catalog." xml:space="preserve">
+    <value>Manage the promotion and artwork shown above the product catalog.</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="Message details" xml:space="preserve">
+    <value>Message details</value>
+  </data>
+  <data name="Message is required." xml:space="preserve">
+    <value>Message is required.</value>
+  </data>
+  <data name="Message must be 4000 characters or fewer." xml:space="preserve">
+    <value>Message must be 4000 characters or fewer.</value>
+  </data>
+  <data name="Message not found." xml:space="preserve">
+    <value>Message not found.</value>
+  </data>
+  <data name="Messages inbox" xml:space="preserve">
+    <value>Messages inbox</value>
+  </data>
+  <data name="My account" xml:space="preserve">
+    <value>My account</value>
+  </data>
+  <data name="My orders" xml:space="preserve">
+    <value>My orders</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Name is required." xml:space="preserve">
+    <value>Name is required.</value>
+  </data>
+  <data name="New account" xml:space="preserve">
+    <value>New account</value>
+  </data>
+  <data name="New banner" xml:space="preserve">
+    <value>New banner</value>
+  </data>
+  <data name="New category" xml:space="preserve">
+    <value>New category</value>
+  </data>
+  <data name="New category name" xml:space="preserve">
+    <value>New category name</value>
+  </data>
+  <data name="New message" xml:space="preserve">
+    <value>New message</value>
+  </data>
+  <data name="New password" xml:space="preserve">
+    <value>New password</value>
+  </data>
+  <data name="New password (8–128 characters)" xml:space="preserve">
+    <value>New password (8–128 characters)</value>
+  </data>
+  <data name="New password (optional, 8–128 characters)" xml:space="preserve">
+    <value>New password (optional, 8–128 characters)</value>
+  </data>
+  <data name="New product" xml:space="preserve">
+    <value>New product</value>
+  </data>
+  <data name="No products matched your search." xml:space="preserve">
+    <value>No products matched your search.</value>
+  </data>
+  <data name="One-time verification code" xml:space="preserve">
+    <value>One-time verification code</value>
+  </data>
+  <data name="Open inbox" xml:space="preserve">
+    <value>Open inbox</value>
+  </data>
+  <data name="Order" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="Order not found." xml:space="preserve">
+    <value>Order not found.</value>
+  </data>
+  <data name="Order status was saved, but its email could not be sent. Check the local mail service." xml:space="preserve">
+    <value>Order status was saved, but its email could not be sent. Check the local mail service.</value>
+  </data>
+  <data name="Orders" xml:space="preserve">
+    <value>Orders</value>
+  </data>
+  <data name="Orders desk" xml:space="preserve">
+    <value>Orders desk</value>
+  </data>
+  <data name="out of stock" xml:space="preserve">
+    <value>out of stock</value>
+  </data>
+  <data name="Overview" xml:space="preserve">
+    <value>Overview</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="Personal details" xml:space="preserve">
+    <value>Personal details</value>
+  </data>
+  <data name="Phone number" xml:space="preserve">
+    <value>Phone number</value>
+  </data>
+  <data name="Phones" xml:space="preserve">
+    <value>Phones</value>
+  </data>
+  <data name="Place order" xml:space="preserve">
+    <value>Place order</value>
+  </data>
+  <data name="Placed" xml:space="preserve">
+    <value>Placed</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="Price and stock must be between zero and 1,000,000." xml:space="preserve">
+    <value>Price and stock must be between zero and 1,000,000.</value>
+  </data>
+  <data name="Price in EGP" xml:space="preserve">
+    <value>Price in EGP</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>Processing</value>
+  </data>
+  <data name="Product" xml:space="preserve">
+    <value>Product</value>
+  </data>
+  <data name="Product description" xml:space="preserve">
+    <value>Product description</value>
+  </data>
+  <data name="Product description is required." xml:space="preserve">
+    <value>Product description is required.</value>
+  </data>
+  <data name="Product description must be 2000 characters or fewer." xml:space="preserve">
+    <value>Product description must be 2000 characters or fewer.</value>
+  </data>
+  <data name="Product details" xml:space="preserve">
+    <value>Product details</value>
+  </data>
+  <data name="Product image" xml:space="preserve">
+    <value>Product image</value>
+  </data>
+  <data name="Product name" xml:space="preserve">
+    <value>Product name</value>
+  </data>
+  <data name="Product name is required." xml:space="preserve">
+    <value>Product name is required.</value>
+  </data>
+  <data name="Product name must be 160 characters or fewer." xml:space="preserve">
+    <value>Product name must be 160 characters or fewer.</value>
+  </data>
+  <data name="Product not found." xml:space="preserve">
+    <value>Product not found.</value>
+  </data>
+  <data name="Read" xml:space="preserve">
+    <value>Read</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Refresh inbox" xml:space="preserve">
+    <value>Refresh inbox</value>
+  </data>
+  <data name="Registered" xml:space="preserve">
+    <value>Registered</value>
+  </data>
+  <data name="Remove / archive" xml:space="preserve">
+    <value>Remove / archive</value>
+  </data>
+  <data name="Repeat new password" xml:space="preserve">
+    <value>Repeat new password</value>
+  </data>
+  <data name="Repeat password" xml:space="preserve">
+    <value>Repeat password</value>
+  </data>
+  <data name="Replied" xml:space="preserve">
+    <value>Replied</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>Reply</value>
+  </data>
+  <data name="Reply is required." xml:space="preserve">
+    <value>Reply is required.</value>
+  </data>
+  <data name="Reply must be 4000 characters or fewer." xml:space="preserve">
+    <value>Reply must be 4000 characters or fewer.</value>
+  </data>
+  <data name="Reply sent successfully." xml:space="preserve">
+    <value>Reply sent successfully.</value>
+  </data>
+  <data name="Request a single-use code by email, then choose a new password." xml:space="preserve">
+    <value>Request a single-use code by email, then choose a new password.</value>
+  </data>
+  <data name="Reset code" xml:space="preserve">
+    <value>Reset code</value>
+  </data>
+  <data name="Reset password" xml:space="preserve">
+    <value>Reset password</value>
+  </data>
+  <data name="Reset your password" xml:space="preserve">
+    <value>Reset your password</value>
+  </data>
+  <data name="Review customer questions and send replies through the secure local mail service." xml:space="preserve">
+    <value>Review customer questions and send replies through the secure local mail service.</value>
+  </data>
+  <data name="Review orders" xml:space="preserve">
+    <value>Review orders</value>
+  </data>
+  <data name="Review purchases and update fulfillment status." xml:space="preserve">
+    <value>Review purchases and update fulfillment status.</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Sales" xml:space="preserve">
+    <value>Sales</value>
+  </data>
+  <data name="Save account" xml:space="preserve">
+    <value>Save account</value>
+  </data>
+  <data name="Save banner" xml:space="preserve">
+    <value>Save banner</value>
+  </data>
+  <data name="Save category" xml:space="preserve">
+    <value>Save category</value>
+  </data>
+  <data name="Save changes" xml:space="preserve">
+    <value>Save changes</value>
+  </data>
+  <data name="Save product" xml:space="preserve">
+    <value>Save product</value>
+  </data>
+  <data name="Save settings" xml:space="preserve">
+    <value>Save settings</value>
+  </data>
+  <data name="Search must be 120 characters or fewer." xml:space="preserve">
+    <value>Search must be 120 characters or fewer.</value>
+  </data>
+  <data name="Search name or email" xml:space="preserve">
+    <value>Search name or email</value>
+  </data>
+  <data name="Search products..." xml:space="preserve">
+    <value>Search products...</value>
+  </data>
+  <data name="Search sender, subject, or message" xml:space="preserve">
+    <value>Search sender, subject, or message</value>
+  </data>
+  <data name="SECURE LOCAL STORE" xml:space="preserve">
+    <value>SECURE LOCAL STORE</value>
+  </data>
+  <data name="Select a banner first." xml:space="preserve">
+    <value>Select a banner first.</value>
+  </data>
+  <data name="Select a category first." xml:space="preserve">
+    <value>Select a category first.</value>
+  </data>
+  <data name="Select a message first." xml:space="preserve">
+    <value>Select a message first.</value>
+  </data>
+  <data name="Select a product first." xml:space="preserve">
+    <value>Select a product first.</value>
+  </data>
+  <data name="Select an order to see its items." xml:space="preserve">
+    <value>Select an order to see its items.</value>
+  </data>
+  <data name="Send a note to the TechHub team and follow your previous messages." xml:space="preserve">
+    <value>Send a note to the TechHub team and follow your previous messages.</value>
+  </data>
+  <data name="Send another code" xml:space="preserve">
+    <value>Send another code</value>
+  </data>
+  <data name="Send email verification code" xml:space="preserve">
+    <value>Send email verification code</value>
+  </data>
+  <data name="Send message" xml:space="preserve">
+    <value>Send message</value>
+  </data>
+  <data name="Send one test email" xml:space="preserve">
+    <value>Send one test email</value>
+  </data>
+  <data name="Send reply" xml:space="preserve">
+    <value>Send reply</value>
+  </data>
+  <data name="Send reset code" xml:space="preserve">
+    <value>Send reset code</value>
+  </data>
+  <data name="Sent" xml:space="preserve">
+    <value>Sent</value>
+  </data>
+  <data name="Set an initial password for the new account." xml:space="preserve">
+    <value>Set an initial password for the new account.</value>
+  </data>
+  <data name="Set or replace password" xml:space="preserve">
+    <value>Set or replace password</value>
+  </data>
+  <data name="Set up TechHub" xml:space="preserve">
+    <value>Set up TechHub</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Settings saved." xml:space="preserve">
+    <value>Settings saved.</value>
+  </data>
+  <data name="Shipped" xml:space="preserve">
+    <value>Shipped</value>
+  </data>
+  <data name="Shipping fee (EGP)" xml:space="preserve">
+    <value>Shipping fee (EGP)</value>
+  </data>
+  <data name="Shop" xml:space="preserve">
+    <value>Shop</value>
+  </data>
+  <data name="Short description" xml:space="preserve">
+    <value>Short description</value>
+  </data>
+  <data name="Short subtitle" xml:space="preserve">
+    <value>Short subtitle</value>
+  </data>
+  <data name="Show this banner in the shop" xml:space="preserve">
+    <value>Show this banner in the shop</value>
+  </data>
+  <data name="Sign in" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Sign in is required for this operation." xml:space="preserve">
+    <value>Sign in is required for this operation.</value>
+  </data>
+  <data name="Sign in to your account to continue." xml:space="preserve">
+    <value>Sign in to your account to continue.</value>
+  </data>
+  <data name="Sign out" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Start service" xml:space="preserve">
+    <value>Start service</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Stock" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="Stop service" xml:space="preserve">
+    <value>Stop service</value>
+  </data>
+  <data name="Store configuration" xml:space="preserve">
+    <value>Store configuration</value>
+  </data>
+  <data name="Store shipping rules and connect the desktop app to its private local mail service." xml:space="preserve">
+    <value>Store shipping rules and connect the desktop app to its private local mail service.</value>
+  </data>
+  <data name="Storefront banners" xml:space="preserve">
+    <value>Storefront banners</value>
+  </data>
+  <data name="Street, building, city" xml:space="preserve">
+    <value>Street, building, city</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="Subject is required." xml:space="preserve">
+    <value>Subject is required.</value>
+  </data>
+  <data name="Subject must be 180 characters or fewer." xml:space="preserve">
+    <value>Subject must be 180 characters or fewer.</value>
+  </data>
+  <data name="Subtitle" xml:space="preserve">
+    <value>Subtitle</value>
+  </data>
+  <data name="Subtotal" xml:space="preserve">
+    <value>Subtotal</value>
+  </data>
+  <data name="Subtotal: 0.00 EGP" xml:space="preserve">
+    <value>Subtotal: 0.00 EGP</value>
+  </data>
+  <data name="TechHub" xml:space="preserve">
+    <value>TechHub</value>
+  </data>
+  <data name="Technology&#xA;that fits your day." xml:space="preserve">
+    <value>Technology
+that fits your day.</value>
+  </data>
+  <data name="Technology that fits your day." xml:space="preserve">
+    <value>Technology that fits your day.</value>
+  </data>
+  <data name="The account is inactive or no longer exists." xml:space="preserve">
+    <value>The account is inactive or no longer exists.</value>
+  </data>
+  <data name="The account session is no longer valid. Sign in again." xml:space="preserve">
+    <value>The account session is no longer valid. Sign in again.</value>
+  </data>
+  <data name="The administrator role is missing from the database." xml:space="preserve">
+    <value>The administrator role is missing from the database.</value>
+  </data>
+  <data name="The code could not be sent. Check the local mail service or try again later." xml:space="preserve">
+    <value>The code could not be sent. Check the local mail service or try again later.</value>
+  </data>
+  <data name="The customer role is missing from the database." xml:space="preserve">
+    <value>The customer role is missing from the database.</value>
+  </data>
+  <data name="The operation could not be completed. Please try again. Diagnostic details were saved locally." xml:space="preserve">
+    <value>The operation could not be completed. Please try again. Diagnostic details were saved locally.</value>
+  </data>
+  <data name="The passwords do not match." xml:space="preserve">
+    <value>The passwords do not match.</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="There is not enough stock for another item." xml:space="preserve">
+    <value>There is not enough stock for another item.</value>
+  </data>
+  <data name="This email is already registered." xml:space="preserve">
+    <value>This email is already registered.</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Track your recent TechHub purchases." xml:space="preserve">
+    <value>Track your recent TechHub purchases.</value>
+  </data>
+  <data name="Unanswered" xml:space="preserve">
+    <value>Unanswered</value>
+  </data>
+  <data name="Unread messages" xml:space="preserve">
+    <value>Unread messages</value>
+  </data>
+  <data name="Unread only" xml:space="preserve">
+    <value>Unread only</value>
+  </data>
+  <data name="Update status" xml:space="preserve">
+    <value>Update status</value>
+  </data>
+  <data name="Update your name and contact details. A new password is optional." xml:space="preserve">
+    <value>Update your name and contact details. A new password is optional.</value>
+  </data>
+  <data name="Use 8 to 128 characters, including a letter and a number." xml:space="preserve">
+    <value>Use 8 to 128 characters, including a letter and a number.</value>
+  </data>
+  <data name="Use My account to change your own password." xml:space="preserve">
+    <value>Use My account to change your own password.</value>
+  </data>
+  <data name="Use the email address linked to your account." xml:space="preserve">
+    <value>Use the email address linked to your account.</value>
+  </data>
+  <data name="Useful tech, thoughtfully chosen." xml:space="preserve">
+    <value>Useful tech, thoughtfully chosen.</value>
+  </data>
+  <data name="User not found." xml:space="preserve">
+    <value>User not found.</value>
+  </data>
+  <data name="Users &amp; access" xml:space="preserve">
+    <value>Users &amp; access</value>
+  </data>
+  <data name="Verification code" xml:space="preserve">
+    <value>Verification code</value>
+  </data>
+  <data name="Verified" xml:space="preserve">
+    <value>Verified</value>
+  </data>
+  <data name="Verified sender email" xml:space="preserve">
+    <value>Verified sender email</value>
+  </data>
+  <data name="Verified sender name" xml:space="preserve">
+    <value>Verified sender name</value>
+  </data>
+  <data name="Verify address" xml:space="preserve">
+    <value>Verify address</value>
+  </data>
+  <data name="Verify email address" xml:space="preserve">
+    <value>Verify email address</value>
+  </data>
+  <data name="Verify your email" xml:space="preserve">
+    <value>Verify your email</value>
+  </data>
+  <data name="Welcome to TechHub" xml:space="preserve">
+    <value>Welcome to TechHub</value>
+  </data>
+  <data name="What do you need help with?" xml:space="preserve">
+    <value>What do you need help with?</value>
+  </data>
+  <data name="Write a message first." xml:space="preserve">
+    <value>Write a message first.</value>
+  </data>
+  <data name="Write a reply first." xml:space="preserve">
+    <value>Write a reply first.</value>
+  </data>
+  <data name="You can only verify your own email address." xml:space="preserve">
+    <value>You can only verify your own email address.</value>
+  </data>
+  <data name="You cannot deactivate your own account." xml:space="preserve">
+    <value>You cannot deactivate your own account.</value>
+  </data>
+  <data name="You cannot update this message." xml:space="preserve">
+    <value>You cannot update this message.</value>
+  </data>
+  <data name="You cannot view these messages." xml:space="preserve">
+    <value>You cannot view these messages.</value>
+  </data>
+  <data name="You cannot view this order." xml:space="preserve">
+    <value>You cannot view this order.</value>
+  </data>
+  <data name="you@example.com" xml:space="preserve">
+    <value>you@example.com</value>
+  </data>
+  <data name="Your account was updated." xml:space="preserve">
+    <value>Your account was updated.</value>
+  </data>
+  <data name="Your cart" xml:space="preserve">
+    <value>Your cart</value>
+  </data>
+  <data name="Your cart is empty" xml:space="preserve">
+    <value>Your cart is empty</value>
+  </data>
+  <data name="Your cart is empty&#xA;&#xA;Choose a product and tap Add to cart." xml:space="preserve">
+    <value>Your cart is empty
+
+Choose a product and tap Add to cart.</value>
+  </data>
+  <data name="Your cart is empty." xml:space="preserve">
+    <value>Your cart is empty.</value>
+  </data>
+  <data name="Your contact and delivery details stay in the local TechHub database." xml:space="preserve">
+    <value>Your contact and delivery details stay in the local TechHub database.</value>
+  </data>
+  <data name="Your full name" xml:space="preserve">
+    <value>Your full name</value>
+  </data>
+  <data name="Your message was saved to the TechHub inbox." xml:space="preserve">
+    <value>Your message was saved to the TechHub inbox.</value>
+  </data>
+  <data name="Your password" xml:space="preserve">
+    <value>Your password</value>
+  </data>
+  <data name="Your TechHub workspace" xml:space="preserve">
+    <value>Your TechHub workspace</value>
+  </data>
+  <data name="العربية" xml:space="preserve">
+    <value>العربية</value>
+  </data>
+  <data name="TechHub | Everyday technology" xml:space="preserve">
+    <value>TechHub | Everyday technology</value>
+  </data>
+  <data name="Everyday technology" xml:space="preserve">
+    <value>Everyday technology</value>
+  </data>
+  <data name="Your display preferences could not be saved. The change will last until the application closes." xml:space="preserve">
+    <value>Your display preferences could not be saved. The change will last until the application closes.</value>
+  </data>
+  <data name="Cash on delivery" xml:space="preserve">
+    <value>Cash on delivery</value>
+  </data>
+  <data name="Administrator" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>New</value>
+  </data>
+<data name="Show password"><value>Show password</value></data><data name="Hide password"><value>Hide password</value></data><data name="Confirm initial / replacement password"><value>Confirm initial / replacement password</value></data><data name="Initial / replacement password (8–128 characters)"><value>Initial / replacement password (8–128 characters)</value></data><data name="Destination for one test email"><value>Destination for one test email</value></data><data name="Paste the reset code"><value>Paste the reset code</value></data><data name="Received:"><value>Received:</value></data><data name="From:"><value>From:</value></data><data name="Subject:"><value>Subject:</value></data><data name="Status:"><value>Status:</value></data><data name="TechHub could not open its local data"><value>TechHub could not open its local data</value></data><data name="Close other TechHub instances, verify that the data folder is writable, and try again. TechHub did not delete or reset the database."><value>Close other TechHub instances, verify that the data folder is writable, and try again. TechHub did not delete or reset the database.</value></data><data name="Diagnostic details were recorded locally."><value>Diagnostic details were recorded locally.</value></data><data name="Complete the setup in the opened service window, then check status."><value>Complete the setup in the opened service window, then check status.</value></data><data name="Start requested. Check status in a moment."><value>Start requested. Check status in a moment.</value></data><data name="Stop requested."><value>Stop requested.</value></data><data name="Subtotal: {0} EGP | Delivery: {1} | Total: {2} EGP"><value>Subtotal: {0} EGP | Delivery: {1} | Total: {2} EGP</value></data><data name="{0} EGP · {1} in stock"><value>{0} EGP · {1} in stock</value></data><data name="{0} EGP · out of stock"><value>{0} EGP · out of stock</value></data><data name="From: {0} &lt;{1}&gt; | Received: {2:g} | Subject: {3} | Status: {4} | {5}"><value>From: {0} &lt;{1}&gt; | Received: {2:g} | Subject: {3} | Status: {4} | {5}</value></data><data name="A confirmation email was sent."><value>A confirmation email was sent.</value></data><data name="Email confirmation is unavailable until the local mail service is configured."><value>Email confirmation is unavailable until the local mail service is configured.</value></data><data name="Order {0} was placed. Total: {1:N2} EGP."><value>Order {0} was placed. Total: {1:N2} EGP.</value></data><data name="Subtotal: {0:N2} EGP | Delivery: Free | Total: {1:N2} EGP"><value>Subtotal: {0:N2} EGP | Delivery: Free | Total: {1:N2} EGP</value></data><data name="Subtotal: {0:N2} EGP | Delivery: {1:N2} EGP | Total: {2:N2} EGP"><value>Subtotal: {0:N2} EGP | Delivery: {1:N2} EGP | Total: {2:N2} EGP</value></data><data name="{0:N2} EGP · {1} in stock"><value>{0:N2} EGP · {1} in stock</value></data><data name="{0:N2} EGP · out of stock"><value>{0:N2} EGP · out of stock</value></data><data name="Account not found."><value>Account not found.</value></data><data name="The verification code is invalid or expired."><value>The verification code is invalid or expired.</value></data><data name="The reset code is invalid or expired."><value>The reset code is invalid or expired.</value></data><data name="A cancelled order cannot be confirmed."><value>A cancelled order cannot be confirmed.</value></data><data name="Move or remove this category's products before deleting the category."><value>Move or remove this category's products before deleting the category.</value></data><data name="A cancelled order cannot be reopened; place a new order instead."><value>A cancelled order cannot be reopened; place a new order instead.</value></data><data name="Use My account to manage your own profile; your role cannot be changed here."><value>Use My account to manage your own profile; your role cannot be changed here.</value></data><data name="Use My account to edit your own profile or password."><value>Use My account to edit your own profile or password.</value></data><data name="Use My account to edit your own profile; your access cannot be changed here."><value>Use My account to edit your own profile; your access cannot be changed here.</value></data><data name="Shipping and stock settings are outside their allowed ranges."><value>Shipping and stock settings are outside their allowed ranges.</value></data><data name="Email service must use the local address http://127.0.0.1:47831/email."><value>Email service must use the local address http://127.0.0.1:47831/email.</value></data><data name="The reply was not sent. Check the local mail proxy and sender settings, then try again."><value>The reply was not sent. Check the local mail proxy and sender settings, then try again.</value></data><data name="Choose a JPG or PNG image."><value>Choose a JPG or PNG image.</value></data><data name="Image paths must refer to the TechHub image store."><value>Image paths must refer to the TechHub image store.</value></data><data name="Customer accounts only."><value>Customer accounts only.</value></data><data name="Not enough stock for {0}."><value>Not enough stock for {0}.</value></data><data name="{0} is unavailable."><value>{0} is unavailable.</value></data><data name="Select an existing account first."><value>Select an existing account first.</value></data><data name="Enter a replacement password first."><value>Enter a replacement password first.</value></data><data name="Password reset. Share the replacement password with the user securely."><value>Password reset. Share the replacement password with the user securely.</value></data><data name="Verification code sent."><value>Verification code sent.</value></data><data name="The address is already verified, or mail is unavailable / rate limited."><value>The address is already verified, or mail is unavailable / rate limited.</value></data><data name="Your account was created. Email verification is waiting for the local mail service setup."><value>Your account was created. Email verification is waiting for the local mail service setup.</value></data><data name="Delete the empty category?"><value>Delete the empty category?</value></data><data name="Remove this product? Products with order history will be archived."><value>Remove this product? Products with order history will be archived.</value></data><data name="No records to display."><value>No records to display.</value></data><data name="Orders table"><value>Orders table</value></data><data name="Products table"><value>Products table</value></data><data name="Users table"><value>Users table</value></data><data name="Messages table"><value>Messages table</value></data><data name="Support messages table"><value>Support messages table</value></data><data name="Remove one item"><value>Remove one item</value></data><data name="Messages inbox · {0}"><value>Messages inbox · {0}</value></data><data name="Banners table"><value>Banners table</value></data><data name="The configured email endpoint is not the local TechHub service."><value>The configured email endpoint is not the local TechHub service.</value></data><data name="Local mail service is running."><value>Local mail service is running.</value></data><data name="Local mail service responded with {0}."><value>Local mail service responded with {0}.</value></data><data name="Status check cancelled."><value>Status check cancelled.</value></data><data name="Local mail service is not running."><value>Local mail service is not running.</value></data><data name="The local mail service is not configured."><value>The local mail service is not configured.</value></data><data name="Set the local proxy URL to http://127.0.0.1:47831/email."><value>Set the local proxy URL to http://127.0.0.1:47831/email.</value></data><data name="Configure the local mail service and Brevo API key first."><value>Configure the local mail service and Brevo API key first.</value></data><data name="Add the verified Brevo sender email in Settings."><value>Add the verified Brevo sender email in Settings.</value></data><data name="Local mail service authentication failed. Reconfigure the local service."><value>Local mail service authentication failed. Reconfigure the local service.</value></data><data name="Brevo rejected the message or could not be reached."><value>Brevo rejected the message or could not be reached.</value></data><data name="Brevo did not respond before the delivery timeout."><value>Brevo did not respond before the delivery timeout.</value></data><data name="Loading store metrics…"><value>Loading store metrics…</value></data><data name="Refresh overview"><value>Refresh overview</value></data><data name="From"><value>From</value></data><data name="Your password was changed. Sign in with your new password."><value>Your password was changed. Sign in with your new password.</value></data><data name="Order {0}: {1}"><value>Order {0}: {1}</value></data><data name="Phone"><value>Phone</value></data>
+  <data name="A separate SQLite database for direct ADO.NET CRUD, parameters and transaction rollback." xml:space="preserve"><value>A separate SQLite database for direct ADO.NET CRUD, parameters and transaction rollback.</value></data>
+  <data name="Isolated ADO.NET sample record" xml:space="preserve"><value>Isolated ADO.NET sample record</value></data>
+
+
+  <data name="Insert sample" xml:space="preserve"><value>Insert sample</value></data>
+  <data name="Update selected" xml:space="preserve"><value>Update selected</value></data>
+  <data name="Delete selected demo row" xml:space="preserve"><value>Delete selected demo row</value></data>
+  <data name="Demonstrate rollback" xml:space="preserve"><value>Demonstrate rollback</value></data>
+  <data name="Refresh from SQLite" xml:space="preserve"><value>Refresh from SQLite</value></data>
+
+
+  <data name="Records were read again from SQLite." xml:space="preserve"><value>Records were read again from SQLite.</value></data>
+  <data name="Inserted row {0} and committed it to the isolated SQLite database." xml:space="preserve"><value>Inserted row {0} and committed it to the isolated SQLite database.</value></data>
+  <data name="Updated row {0} and committed the changes to SQLite." xml:space="preserve"><value>Updated row {0} and committed the changes to SQLite.</value></data>
+
+  <data name="Deleted demonstration row {0}; no TechHub store records were addressed." xml:space="preserve"><value>Deleted demonstration row {0}; no TechHub store records were addressed.</value></data>
+  <data name="Inserted row {0} inside a transaction, rolled it back, and verified it is absent." xml:space="preserve"><value>Inserted row {0} inside a transaction, rolled it back, and verified it is absent.</value></data>
+  <data name="SQLite could not complete the demo operation (error {0}). See the local diagnostic log." xml:space="preserve"><value>SQLite could not complete the demo operation (error {0}). See the local diagnostic log.</value></data>
+
+
+
+
+  <data name="Select a demonstration record first." xml:space="preserve"><value>Select a demonstration record first.</value></data>
+  <data name="The selected demonstration record no longer exists." xml:space="preserve"><value>The selected demonstration record no longer exists.</value></data>
+  <data name="Rollback verification failed: the temporary row is still present." xml:space="preserve"><value>Rollback verification failed: the temporary row is still present.</value></data>
+  <data name="This row is inserted inside a transaction, then rolled back." xml:space="preserve"><value>This row is inserted inside a transaction, then rolled back.</value></data>
+
+  <data name="Notes" xml:space="preserve"><value>Notes</value></data>
+  <data name="Created (UTC)" xml:space="preserve"><value>Created (UTC)</value></data>  <data name="Password must be 8–128 characters and include at least one letter and one number." xml:space="preserve">
+    <value>Password must be 8–128 characters and include at least one letter and one number.</value>
+  </data>
+  <data name="This email is already registered. Please log in or use another email address." xml:space="preserve">
+    <value>This email is already registered. Please log in or use another email address.</value>
+  </data>
+  <data name="Registration could not be completed. Please review your details and try again." xml:space="preserve">
+    <value>Registration could not be completed. Please review your details and try again.</value>
+  </data>
+</root>

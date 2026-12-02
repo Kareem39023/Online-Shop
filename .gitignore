@@ -1,0 +1,46 @@
+**/bin/
+**/obj/
+.dotnet-home/
+.dotnet-cli/
+.vs/
+.vscode/
+Backups/
+ValidationResults/
+*.user
+*.suo
+
+# Local SQLite stores, snapshots, preferences, and diagnostic output.
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.seed-lock
+*.bak
+*.backup
+*.log
+**/Logs/
+**/preferences.json
+
+# Private runtime configuration, credentials, and signing material.
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+*.secrets
+*.secrets.*
+*.private.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Temporary files and generated distribution archives.
+*.tmp
+*.temp
+*.zip
+*.7z
+*.rar
