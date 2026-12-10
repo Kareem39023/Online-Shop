@@ -17,6 +17,7 @@ public sealed class AdminCatalogControl : AppScreen
     private readonly PictureBox preview = new() { Width = 250, Height = 150, SizeMode = PictureBoxSizeMode.Zoom, BackColor = Theme.Canvas };
     private string imagePath = "";
     private int selectedId;
+    private int refreshVersion;
 
     public AdminCatalogControl(MainForm main) : base(main, "Catalog", "Add products, update pricing and stock, or retire a discontinued listing.")
     {
@@ -61,13 +62,21 @@ public sealed class AdminCatalogControl : AppScreen
         grid.Columns.Add(new DataGridViewCheckBoxColumn { HeaderText = "Live", DataPropertyName = "Active", Width = 55 });
         Theme.AddGridEmptyState(grid);
     }
-    private void RefreshProducts()
+    private async void RefreshProducts()
     {
-        var cats = Service.Categories().ToDictionary(x => x.Id, x => x.Name);
-        var list = Service.Products(includeInactive: true, actor: Main.CurrentUser!);
-        grid.DataSource = list;
-        foreach (DataGridViewRow row in grid.Rows)
-            if (row.DataBoundItem is Product p) row.Cells["Category"].Value = cats.GetValueOrDefault(p.CategoryId, "—");
+        int version = ++refreshVersion;
+        var actor = Main.CurrentUser!;
+        try
+        {
+            var data = await Task.Run(() => (
+                Categories: Service.Categories().ToDictionary(x => x.Id, x => x.Name),
+                Products: Service.Products(includeInactive: true, actor: actor)));
+            if (IsDisposed || version != refreshVersion) return;
+            grid.DataSource = data.Products;
+            foreach (DataGridViewRow row in grid.Rows)
+                if (row.DataBoundItem is Product p) row.Cells["Category"].Value = data.Categories.GetValueOrDefault(p.CategoryId, "—");
+        }
+        catch (Exception ex) { if (!IsDisposed && version == refreshVersion) Error(ex); }
     }
     private void RefreshCategories()
     {

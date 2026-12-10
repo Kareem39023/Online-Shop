@@ -90,7 +90,7 @@ public sealed class EmailNotifications
             return response.IsSuccessStatusCode ? "Local mail service is running." : $"Local mail service responded with {(int)response.StatusCode}.";
         }
         catch (OperationCanceledException) when (token.IsCancellationRequested) { return "Status check cancelled."; }
-        catch { return "Local mail service is not running."; }
+        catch (Exception ex) { Helpers.AppLog.Write(ex, "Checking mail service status"); return "Local mail service is not running."; }
     }
 
     public async Task<bool> CheckLocalProxyAsync(CancellationToken token = default)
@@ -98,7 +98,7 @@ public sealed class EmailNotifications
         var setting = app.MailSettings();
         if (!IsLocalEndpoint(setting.EmailServiceUrl)) return false;
         try { using var response = await client.GetAsync(new Uri(new Uri(setting.EmailServiceUrl), "/health"), token).ConfigureAwait(false); return response.IsSuccessStatusCode; }
-        catch { return false; }
+        catch (Exception ex) { Helpers.AppLog.Write(ex, "Checking mail service availability"); return false; }
     }
 
     private async Task<bool> SendAsync(string type, string recipient, string subject, string html, string key, CancellationToken token)
@@ -150,7 +150,7 @@ public sealed class EmailNotifications
             command.Parameters.AddWithValue("$sent", status == "Accepted" ? DateTime.Now.ToString("O", System.Globalization.CultureInfo.InvariantCulture) : (object)DBNull.Value);
             command.ExecuteNonQuery();
         }
-        catch { /* Delivery outcome remains independent of the audit record. */ }
+        catch (Exception ex) { Helpers.AppLog.Write(ex, "Recording mail delivery"); }
     }
 
     private static bool IsLocalEndpoint(string endpoint)

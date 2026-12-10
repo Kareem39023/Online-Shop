@@ -12,6 +12,7 @@
     <ProjectReference Include="..\TechHub.LocalMailProxy.Security\TechHub.LocalMailProxy.Security.csproj" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Data\schema.sql" LogicalName="MyForm.Data.schema.sql" />
     <Content Include="Resources\Images\**\*.*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

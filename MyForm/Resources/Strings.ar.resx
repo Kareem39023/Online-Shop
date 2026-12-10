@@ -974,4 +974,35 @@
   <data name="Registration could not be completed. Please review your details and try again." xml:space="preserve">
     <value>تعذر إكمال التسجيل. يرجى مراجعة بياناتك والمحاولة مرة أخرى.</value>
   </data>
+  <data name="Track an order" xml:space="preserve"><value>تتبّع طلب</value></data>
+  <data name="Tracking server" xml:space="preserve"><value>خادم تتبّع الطلبات</value></data>
+  <data name="Order report" xml:space="preserve"><value>تقرير الطلبات</value></data>
+  <data name="Request status" xml:space="preserve"><value>طلب حالة الطلب</value></data>
+  <data name="Server address" xml:space="preserve"><value>عنوان الخادم</value></data>
+  <data name="Order number" xml:space="preserve"><value>رقم الطلب</value></data>
+  <data name="Connected clients" xml:space="preserve"><value>العملاء المتصلون</value></data>
+  <data name="Port" xml:space="preserve"><value>المنفذ</value></data>
+  <data name="Start server" xml:space="preserve"><value>تشغيل الخادم</value></data>
+  <data name="Stop server" xml:space="preserve"><value>إيقاف الخادم</value></data>
+  <data name="Connect" xml:space="preserve"><value>اتصال</value></data>
+  <data name="Disconnect" xml:space="preserve"><value>قطع الاتصال</value></data>
+  <data name="Server activity" xml:space="preserve"><value>سجل الخادم</value></data>
+  <data name="Request history" xml:space="preserve"><value>سجل الطلبات</value></data>
+  <data name="Ready" xml:space="preserve"><value>جاهز</value></data>
+  <data name="Stopping" xml:space="preserve"><value>جارٍ الإيقاف</value></data>
+  <data name="Starting" xml:space="preserve"><value>جارٍ التشغيل</value></data>
+  <data name="Listening" xml:space="preserve"><value>في انتظار الاتصالات</value></data>
+  <data name="Connecting" xml:space="preserve"><value>جارٍ الاتصال</value></data>
+  <data name="Connected" xml:space="preserve"><value>متصل</value></data>
+  <data name="Stopped" xml:space="preserve"><value>متوقف</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>غير متصل</value></data>
+  <data name="Connection failed" xml:space="preserve"><value>فشل الاتصال</value></data>
+  <data name="Export orders CSV" xml:space="preserve"><value>تصدير الطلبات إلى CSV</value></data>
+  <data name="Cancel export" xml:space="preserve"><value>إلغاء التصدير</value></data>
+  <data name="Cancelling" xml:space="preserve"><value>جارٍ الإلغاء</value></data>
+  <data name="Preparing report" xml:space="preserve"><value>جارٍ إعداد التقرير</value></data>
+  <data name="{0} of {1} orders ({2}%)" xml:space="preserve"><value>تم تصدير {0} من {1} طلب ({2}%)</value></data>
+  <data name="Exported {0} orders to {1}" xml:space="preserve"><value>تم تصدير {0} طلب إلى {1}</value></data>
+  <data name="Export cancelled" xml:space="preserve"><value>تم إلغاء التصدير</value></data>
+  <data name="Export failed: {0}" xml:space="preserve"><value>فشل التصدير: {0}</value></data>
 </root>

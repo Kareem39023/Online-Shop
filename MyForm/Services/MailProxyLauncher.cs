@@ -14,8 +14,13 @@ public static class MailProxyLauncher
         {
             if (DpapiStore.Load() is null) return;
             using var client = new HttpClient(new HttpClientHandler { UseProxy = false }) { Timeout = TimeSpan.FromMilliseconds(800) };
-            try { if ((await client.GetAsync("http://127.0.0.1:47831/health").ConfigureAwait(false)).IsSuccessStatusCode) return; }
-            catch { }
+            try
+            {
+                using var health = await client.GetAsync("http://127.0.0.1:47831/health").ConfigureAwait(false);
+                if (health.IsSuccessStatusCode) return;
+            }
+            catch (Exception ex) when (ex is HttpRequestException or OperationCanceledException)
+            { Helpers.AppLog.Write(ex, "Probing mail service before startup"); }
             string? local = FindExecutable();
             if (local is null) return;
             Process.Start(new ProcessStartInfo
@@ -24,7 +29,7 @@ public static class MailProxyLauncher
                 UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden
             });
         }
-        catch { /* A missing or unconfigured local mail service must not prevent the store from opening. */ }
+        catch (Exception ex) { Helpers.AppLog.Write(ex, "Starting configured mail service"); }
     }
 
     public static string? FindExecutable()

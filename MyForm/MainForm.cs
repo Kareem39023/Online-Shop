@@ -15,6 +15,8 @@ public sealed class MainForm : Form
     private readonly Button themeToggle = new();
     private readonly Button languageToggle = new();
     private readonly bool isAdminPreview;
+    private readonly HashSet<Task> activities = new();
+    private bool finishingActivities;
     public AppService Service { get; } = new();
     public User? CurrentUser { get; private set; }
     internal bool DatabaseStartupFailed { get; private set; }
@@ -157,6 +159,7 @@ public sealed class MainForm : Form
         sidebar.Visible = true;
         if (shellLayout is not null) shellLayout.ColumnStyles[0].Width = 238;
         AddNav("Shop", ShowShop);
+        AddNav("Track an order", () => ShowTracking());
         if (!IsAdmin) AddNav("My orders", ShowOrders);
         AddNav("Contact support", ShowContact);
         AddNav("My account", ShowAccount);
@@ -166,6 +169,8 @@ public sealed class MainForm : Form
             AddNav("Catalog", ShowCatalog);
             AddNav("Storefront banners", ShowBanners);
             AddNav("Orders desk", ShowOrders);
+            AddNav("Tracking server", () => ShowControl(new TrackingControl(this, serverMode: true)));
+            AddNav("Order report", () => ShowControl(new OrderReportControl(this)));
             AddNav("Users & access", ShowUsers);
             int unread = Service.UnreadMessages(CurrentUser);
             AddNav(unread > 0 ? $"Messages inbox · {unread}" : "Messages inbox", ShowInbox);
@@ -201,6 +206,35 @@ public sealed class MainForm : Form
     public void Logout() { if (CurrentUser is not null) Service.Logout(CurrentUser); CurrentUser = null; RebuildNavigation(); ShowLogin(); }
     public void ShowShop() { if (CurrentUser is null) { ShowLogin(); return; } ShowControl(new ShopControl(this)); }
     public void ShowOrders() { if (CurrentUser is null) return; ShowControl(new OrdersControl(this)); }
+    internal void ShowTracking(string? number = null)
+    {
+        if (CurrentUser is not null) ShowControl(new TrackingControl(this, serverMode: false, number));
+    }
+
+    internal async void TrackActivity(Task task)
+    {
+        activities.Add(task);
+        try { await task; }
+        catch (Exception ex) { AppLog.Write(ex, "Finishing desktop activity"); }
+        finally { activities.Remove(task); }
+    }
+
+    protected override async void OnFormClosing(FormClosingEventArgs e)
+    {
+        base.OnFormClosing(e);
+        if (e.Cancel || (!finishingActivities && activities.Count == 0)) return;
+        e.Cancel = true;
+        if (finishingActivities) return;
+        finishingActivities = true;
+        Enabled = false;
+        var pending = activities.ToArray();
+        foreach (Control page in pageHost.Controls.Cast<Control>().ToArray()) page.Dispose();
+        try { await Task.WhenAll(pending); }
+        catch (Exception ex) { AppLog.Write(ex, "Closing desktop activities"); }
+        await Task.Yield();
+        finishingActivities = false;
+        Close();
+    }
     public void ShowContact() { if (CurrentUser is null) return; ShowControl(new ContactControl(this)); }
     public void ShowAccount() { if (CurrentUser is null) return; ShowControl(new AccountControl(this)); }
     public void ShowOverview() { if (!IsAdmin) return; ShowControl(new AdminOverviewControl(this)); }

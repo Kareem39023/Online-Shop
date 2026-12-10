@@ -31,6 +31,9 @@ public sealed class OrdersControl : AppScreen
             actions.Controls.Add(status); actions.Controls.Add(update);
         }
         var refresh = Theme.Button("Refresh", false, 120); refresh.Click += (_, _) => RefreshOrders(); actions.Controls.Add(refresh);
+        var track = Theme.Button("Track an order", false, 140);
+        track.Click += (_, _) => Main.ShowTracking((grid.CurrentRow?.DataBoundItem as Order)?.Number);
+        actions.Controls.Add(track);
         items.Dock = DockStyle.Fill; items.Padding = new Padding(4, 12, 0, 0);
         layout.Controls.Add(actions, 0, 2); layout.Controls.Add(items, 0, 3); Body.Controls.Add(layout); RefreshOrders();
     }

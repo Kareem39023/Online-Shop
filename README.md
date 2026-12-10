@@ -12,6 +12,8 @@ Existing database files continue using the same SQLite path and existing table n
 
 ## Build and run
 
+Use Windows with the .NET 8 Desktop Runtime and a .NET SDK that supports building .NET 8. In Visual Studio, install the .NET desktop development workload, open `MyForm.sln`, select `MyForm` as the startup project and press F5. The first launch runs the embedded `MyForm/Data/schema.sql`, applies migrations and seeds the SQLite database automatically.
+
 From PowerShell in this folder:
 
 ```powershell
@@ -46,6 +48,23 @@ Use a new path: this command refuses to overwrite a database. It prints newly ge
 - User creation/editing, role and activation filters, administrator promotion, password reset, and audit records. The last active administrator cannot be demoted or disabled.
 - Search and status/unread filters in the support inbox, read tracking, and email replies.
 - Shipping thresholds, sender details, administrator notifications, local proxy controls, and one-time test mail to a chosen address.
+
+## Order tracking and reports
+
+The order tracking module below runs independently of the email service and its credentials.
+
+### Demonstrate TCP order tracking
+
+1. Start TechHub and sign in as an administrator. Open **Tracking server**, leave the port at **47832**, and select **Start server**. Keep this screen open. It shows the listening address, connected clients and activity log.
+2. Launch the same TechHub executable twice more on this computer, using the same Windows user and SQLite database. Each window is a separate client. Sign in to both. For sample requests, place an order in the shop, or choose an existing order in **My orders** or **Orders desk** and select **Track an order**.
+3. On each client's **Track an order** screen, use **127.0.0.1** or **localhost**, enter the server port, and select **Connect**. Enter an order number and select **Request status** repeatedly. Replies show the current SQLite order status. Customers can track their own orders, and administrators can track any order.
+4. Disconnect one client and send another request from the other. Stop the server with the remaining client connected, then restart on the same port and reconnect. Changing the port requires updating each client. Leaving the server or client screen, signing out, or closing the window ends that screen's session.
+
+The server uses `TcpListener.AcceptTcpClientAsync` and an independent task for each client. Messages use a four-byte big-endian length followed by UTF-8 data. One receive loop per connection reads complete frames and sends replies in order. A lock protects the list of active clients. Network callbacks use `BeginInvoke` to update WinForms. Tracking uses a short-lived, single-use permit tied to the signed-in user and order. Both applications run on IPv4 loopback and share the same local TechHub database.
+
+### Demonstrate background export and cancellation
+
+Sign in as an administrator, open **Order report**, choose **Export orders CSV**, and select a destination. The report includes every order in a consistent SQLite snapshot, with its number, date, status and total in EGP. A background `Thread` streams the rows into a temporary file. `IProgress<T>` and `Progress<T>` update the progress bar and row counts on the UI thread. Choose **Cancel export** during a run, then start another export. Leaving the screen also requests cancellation. The target file is replaced only when the export completes. Reports with few orders may finish before a click. The self-test exercises cancellation after writing a row and verifies that a previous file survives.
 
 ## Local Brevo mail service
 

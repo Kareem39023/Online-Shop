@@ -31,6 +31,7 @@ public static class SelfTest
             ExerciseSchema(Check);
             ExerciseStartupFailures(Check, root);
             RegistrationTests.Run(Check);
+            OrderDesktopTests.Run(Check, root);
             // Headless integration tests have no WinForms message loop. Form construction above
             // can install a UI synchronization context; asynchronous checks must not capture it.
             SynchronizationContext.SetSynchronizationContext(null);

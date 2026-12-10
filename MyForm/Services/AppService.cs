@@ -12,7 +12,7 @@ public sealed record CartLine(Product Product, int Quantity);
 public sealed record AdminOverview(int ActiveProducts, int ActiveUsers, int Orders, int UnreadMessages, int LowStock, decimal Sales);
 
 /// <summary>Application workflows implemented with explicit, parameterized SQLite ADO.NET commands.</summary>
-public sealed class AppService
+public sealed partial class AppService
 {
     private const string UserColumns = "Id,FullName,Email,Phone,PasswordHash,RoleId,Active,RegisteredAt,EmailVerified";
     private const string ProductColumns = "Id,Name,CategoryId,Price,Stock,Description,Active,coalesce(ImagePath,'')";

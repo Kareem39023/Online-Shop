@@ -33,6 +33,7 @@ internal static class AdoNetRegressionTests
             app.SaveProduct(productInput, admin);
             var product = app.Products("Regression product").Single();
             var order = app.Checkout(customer, [new CartLine(product, 1)], customer.Phone, "Test address", "Cash on delivery");
+            await TrackingTests.Run(app, admin, customer, outsider, order, directory, check);
             var message = await app.SendMessageAsync(customer, "Regression support", "Body");
 
             void Reject<T>(Action action, string label) where T : Exception
