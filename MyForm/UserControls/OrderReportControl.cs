@@ -10,13 +10,14 @@ internal sealed class OrderReportControl : AppScreen
     private readonly Button cancel = Theme.Button("Cancel export", false, 155);
     private readonly Label status = Theme.Label("Ready", 10, true);
     private readonly ProgressBar bar = new() { Dock = DockStyle.Fill, Height = 18 };
+    private readonly CheckBox slow = new() { Text = "Slow demo mode", AutoSize = true };
     private CancellationTokenSource? operation;
 
     internal OrderReportControl(MainForm main) : base(main, "Order report")
     {
         var layout = new TableLayoutPanel { ColumnCount = 1, RowCount = 3, Dock = DockStyle.Top, AutoSize = true };
         var actions = new FlowLayoutPanel { AutoSize = true, Dock = DockStyle.Top };
-        actions.Controls.AddRange([export, cancel]);
+        actions.Controls.AddRange([export, cancel, slow]);
         layout.Controls.Add(actions, 0, 0);
         layout.Controls.Add(bar, 0, 1);
         layout.Controls.Add(status, 0, 2);
@@ -36,7 +37,7 @@ internal sealed class OrderReportControl : AppScreen
         using var current = new CancellationTokenSource();
         operation = current;
         bar.Value = 0;
-        export.Enabled = false;
+        export.Enabled = slow.Enabled = false;
         cancel.Enabled = true;
         Localization.SetFormattedText(status, "Preparing report");
         var progress = new Progress<ExportProgress>(p =>
@@ -47,7 +48,7 @@ internal sealed class OrderReportControl : AppScreen
         });
         try
         {
-            int count = await Service.ExportOrdersAsync(actor, path, progress, current.Token);
+            int count = await Service.ExportOrdersAsync(actor, path, progress, current.Token, slow.Checked ? 700 : 0);
             if (!IsDisposed) { bar.Value = 100; Localization.SetFormattedText(status, "Exported {0} orders to {1}", count, path); }
         }
         catch (OperationCanceledException) when (current.IsCancellationRequested)
@@ -60,7 +61,7 @@ internal sealed class OrderReportControl : AppScreen
         finally
         {
             operation = null;
-            if (!IsDisposed) { export.Enabled = true; cancel.Enabled = false; }
+            if (!IsDisposed) { export.Enabled = slow.Enabled = true; cancel.Enabled = false; }
         }
     }
 

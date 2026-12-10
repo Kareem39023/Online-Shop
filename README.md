@@ -66,6 +66,12 @@ The server uses `TcpListener.AcceptTcpClientAsync` and an independent task for e
 
 Sign in as an administrator, open **Order report**, choose **Export orders CSV**, and select a destination. The report includes every order in a consistent SQLite snapshot, with its number, date, status and total in EGP. A background `Thread` streams the rows into a temporary file. `IProgress<T>` and `Progress<T>` update the progress bar and row counts on the UI thread. Choose **Cancel export** during a run, then start another export. Leaving the screen also requests cancellation. The target file is replaced only when the export completes. Reports with few orders may finish before a click. The self-test exercises cancellation after writing a row and verifies that a previous file survives.
 
+### Charts (GDI+)
+
+The administrator **Overview** screen draws a bar chart of orders per status with GDI+ (`OrderStatusChart.OnPaint`), using live counts from SQLite. **Refresh overview** reloads it on a background task.
+
+**Slow demo mode** on the Order report screen pauses the export worker thread briefly after each row, so progress and cancellation can be observed with a small database. It is off by default and the progress values remain the real row counts.
+
 ## Local Brevo mail service
 
 The separate `TechHub.LocalMailProxy` service listens only on `127.0.0.1:47831`. It validates sender and recipient fields, limits request size and delivery rate, requires a DPAPI-protected bearer token, guards origins, applies an idempotency ledger, and forwards accepted messages to Brevo over HTTPS. It does not log email contents or credentials.

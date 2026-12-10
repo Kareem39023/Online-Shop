@@ -68,13 +68,22 @@ public sealed partial class AppService
         return status is null ? "Order unavailable for this account." : $"{number} | {status}";
     }
 
-    internal Task<int> ExportOrdersAsync(User actor, string destination, IProgress<ExportProgress> progress, CancellationToken token)
+    internal Dictionary<string, int> GetOrderStatusCounts(User actor)
+    {
+        using var db = SqliteDatabase.OpenConnection();
+        RequireAdmin(db, null, actor);
+        return QueryList(db, null, "SELECT Status,COUNT(*) FROM Orders GROUP BY Status;",
+            row => (Status: row.GetString(0), Count: row.GetInt32(1))).ToDictionary(x => x.Status, x => x.Count);
+    }
+
+    // rowDelayMs is zero in normal use. The report screen can set it to make cancellation easy to demonstrate.
+    internal Task<int> ExportOrdersAsync(User actor, string destination, IProgress<ExportProgress> progress, CancellationToken token, int rowDelayMs = 0)
     {
         var completion = new TaskCompletionSource<int>(TaskCreationOptions.RunContinuationsAsynchronously);
         // SQLite's reader and the CSV writer are synchronous. One worker owns both.
         var worker = new Thread(() =>
         {
-            try { completion.SetResult(WriteOrderReport(actor, destination, progress, token)); }
+            try { completion.SetResult(WriteOrderReport(actor, destination, progress, token, rowDelayMs)); }
             catch (OperationCanceledException) when (token.IsCancellationRequested) { completion.SetCanceled(token); }
             catch (Exception ex) { completion.SetException(ex); }
         }) { IsBackground = true, Name = "TechHub order export" };
@@ -82,7 +91,7 @@ public sealed partial class AppService
         return completion.Task;
     }
 
-    private int WriteOrderReport(User actor, string destination, IProgress<ExportProgress> progress, CancellationToken token)
+    private int WriteOrderReport(User actor, string destination, IProgress<ExportProgress> progress, CancellationToken token, int rowDelayMs)
     {
         if (!Path.GetExtension(destination).Equals(".csv", StringComparison.OrdinalIgnoreCase))
             throw new InvalidOperationException("Choose a CSV file.");
@@ -114,6 +123,8 @@ public sealed partial class AppService
                         progress.Report(update);
                         lastPercent = update.Percent;
                     }
+                    // Waits on the worker thread only, and wakes immediately on cancellation.
+                    if (rowDelayMs > 0) token.WaitHandle.WaitOne(rowDelayMs);
                 }
             }
             tx.Commit();

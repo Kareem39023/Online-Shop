@@ -1005,4 +1005,6 @@ Choose a product and tap Add to cart.</value>
   <data name="Exported {0} orders to {1}" xml:space="preserve"><value>Exported {0} orders to {1}</value></data>
   <data name="Export cancelled" xml:space="preserve"><value>Export cancelled</value></data>
   <data name="Export failed: {0}" xml:space="preserve"><value>Export failed: {0}</value></data>
+  <data name="Orders by status" xml:space="preserve"><value>Orders by status</value></data>
+  <data name="Slow demo mode" xml:space="preserve"><value>Slow demo mode</value></data>
 </root>
