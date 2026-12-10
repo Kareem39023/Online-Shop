@@ -1005,4 +1005,6 @@
   <data name="Exported {0} orders to {1}" xml:space="preserve"><value>تم تصدير {0} طلب إلى {1}</value></data>
   <data name="Export cancelled" xml:space="preserve"><value>تم إلغاء التصدير</value></data>
   <data name="Export failed: {0}" xml:space="preserve"><value>فشل التصدير: {0}</value></data>
+  <data name="Orders by status" xml:space="preserve"><value>الطلبات حسب الحالة</value></data>
+  <data name="Slow demo mode" xml:space="preserve"><value>وضع العرض البطيء</value></data>
 </root>

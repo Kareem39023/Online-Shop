@@ -5,6 +5,7 @@ namespace MyForm.UserControls;
 public sealed class AdminOverviewControl : AppScreen
 {
     private readonly Panel metricsPanel = new() { Dock = DockStyle.Top, AutoSize = true, BackColor = Color.Transparent };
+    private readonly OrderStatusChart chart = new();
     private bool loading;
     public AdminOverviewControl(MainForm main) : base(main, "Overview", "A live view of the TechHub store and the work that needs attention.")
     {
@@ -24,6 +25,8 @@ public sealed class AdminOverviewControl : AppScreen
         shortcuts.Controls.AddRange([catalog, ordersButton, inbox]); Body.Controls.Add(shortcuts);
         var refresh = Theme.Button("Refresh overview", false, 180); refresh.Click += async (_, _) => await RefreshMetricsAsync(refresh);
         shortcuts.Controls.Add(refresh);
+        Body.Controls.Add(chart);
+        chart.BringToFront(); // With DockStyle.Top this places the chart below the other rows.
         Load += async (_, _) => await RefreshMetricsAsync();
     }
 
@@ -35,8 +38,10 @@ public sealed class AdminOverviewControl : AppScreen
         UseWaitCursor = true;
         try
         {
-            var metrics = await Task.Run(() => Service.GetAdminOverview(Main.CurrentUser!));
+            var user = Main.CurrentUser!;
+            var (metrics, statuses) = await Task.Run(() => (Service.GetAdminOverview(user), Service.GetOrderStatusCounts(user)));
             if (IsDisposed) return;
+            chart.SetData(statuses);
             SetMetric("Active products", metrics.ActiveProducts.ToString());
             SetMetric("Customers & admins", metrics.ActiveUsers.ToString());
             SetMetric("Orders", metrics.Orders.ToString());
